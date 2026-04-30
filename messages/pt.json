@@ -1,0 +1,55 @@
+{
+  "Index": {
+    "title": "Sathya PharmaTrust",
+    "subtitle": "Infraestrutura Universal de Autenticação Farmacêutica",
+    "description": "Protegendo vidas através da rastreabilidade imutável em Blockchain.",
+    "getStarted": "Começar Agora",
+    "learnMore": "Saiba Mais",
+    "heroTitle": "Integridade Imutável para Pharma.",
+    "heroDesc": "O padrão global para autenticação farmacêutica. Ancoragem criptográfica de cada unidade a um livro-razão inalterável da produção ao paciente.",
+    "enterpriseAccess": "Acesso Enterprise"
+  },
+  "Auth": {
+    "login": "Entrar",
+    "email": "E-mail Institucional",
+    "password": "Chave de Acesso (Senha)",
+    "submit": "Acessar Sistema",
+    "remember": "Lembrar acesso",
+    "forgot": "Esqueceu a senha",
+    "noAccount": "Não possui licença?",
+    "requestDemo": "Solicitar Demo"
+  },
+  "Dashboard": {
+    "welcome": "Bem-vindo ao Centro de Comando",
+    "activeBatches": "Lotes Ativos",
+    "totalUnits": "Total de Unidades",
+    "validationRate": "Taxa de Validação",
+    "fraudDetection": "Fraudes Detectadas",
+    "networkActivity": "Atividade Global da Rede",
+    "recentAlerts": "Alertas Críticos Recentes",
+    "ledgerStatus": "Status do Ledger",
+    "blockchainSync": "Sincronização Blockchain Ativa"
+  },
+  "Sidebar": {
+    "commandCenter": "Centro de Comando",
+    "dashboard": "Visão Geral",
+    "batches": "Livro de Lotes",
+    "units": "Rastreio de Unidades",
+    "analytics": "Status da Rede",
+    "protocol": "Protocolo Global",
+    "nodes": "Nós",
+    "validators": "Validadores",
+    "governance": "Governança",
+    "security": "Segurança",
+    "ecosystem": "Ecossistema",
+    "compliance": "Compliance",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Serviço",
+    "sla": "Contrato de SLA",
+    "resources": "Recursos",
+    "devPortal": "Portal Dev",
+    "contact": "Suporte Técnico",
+    "settings": "Configurações",
+    "logout": "Desconectar Nó"
+  }
+}

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PharmaTrust Quantum | Institutional Blockchain</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #131318;
+            color: #e4e1e9;
+            overflow-x: hidden;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .quantum-glow {
+            box-shadow: 0 0 20px rgba(0, 219, 233, 0.15);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #dbfcff 0%, #00dbe9 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-error": "#690005",
+                "surface-tint": "#00dbe9",
+                "secondary-container": "#7d01b1",
+                "surface-container-lowest": "#0e0e13",
+                "tertiary-fixed-dim": "#42e355",
+                "tertiary": "#deffd6",
+                "primary-container": "#00f0ff",
+                "inverse-primary": "#006970",
+                "on-tertiary-fixed": "#002204",
+                "surface-container-high": "#2a292f",
+                "error-container": "#93000a",
+                "on-primary-fixed-variant": "#004f54",
+                "secondary-fixed": "#f6d9ff",
+                "primary-fixed": "#7df4ff",
+                "on-secondary-fixed": "#310048",
+                "secondary-fixed-dim": "#e9b3ff",
+                "on-error-container": "#ffdad6",
+                "error": "#ffb4ab",
+                "on-tertiary": "#00390a",
+                "on-surface-variant": "#b9cacb",
+                "surface-bright": "#39383e",
+                "inverse-surface": "#e4e1e9",
+                "surface-container-highest": "#35343a",
+                "on-secondary-container": "#e5a9ff",
+                "on-primary-fixed": "#002022",
+                "on-surface": "#e4e1e9",
+                "tertiary-container": "#59f766",
+                "surface-variant": "#35343a",
+                "inverse-on-surface": "#303036",
+                "on-secondary": "#510074",
+                "on-tertiary-fixed-variant": "#005313",
+                "background": "#131318",
+                "on-tertiary-container": "#006e1c",
+                "on-secondary-fixed-variant": "#7200a3",
+                "outline": "#849495",
+                "on-primary-container": "#006970",
+                "primary": "#dbfcff",
+                "surface-dim": "#131318",
+                "surface": "#131318",
+                "primary-fixed-dim": "#00dbe9",
+                "tertiary-fixed": "#70ff76",
+                "secondary": "#e9b3ff",
+                "surface-container-low": "#1b1b20",
+                "outline-variant": "#3b494b",
+                "surface-container": "#1f1f25",
+                "on-primary": "#00363a",
+                "on-background": "#e4e1e9"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "xl": "80px",
+                "gutter": "24px",
+                "md": "24px",
+                "sm": "12px",
+                "xs": "4px",
+                "lg": "48px",
+                "base": "8px",
+                "margin": "32px"
+            },
+            "fontFamily": {
+                "headline-md": ["Space Grotesk"],
+                "headline-xl": ["Space Grotesk"],
+                "body-lg": ["Manrope"],
+                "headline-lg": ["Space Grotesk"],
+                "body-md": ["Manrope"],
+                "label-caps": ["Space Grotesk"]
+            },
+            "fontSize": {
+                "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-body-md text-on-background bg-background selection:bg-surface-tint/30">
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-8 py-4 bg-slate-950/40 backdrop-blur-2xl border-b border-white/10">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-bold tracking-tighter text-cyan-400 drop-shadow-[0_0_10px_rgba(0,240,255,0.5)] font-headline-md">PHARMA-CHAIN</span>
+<div class="hidden md:flex gap-6">
+<a class="font-space-grotesk tracking-tight text-cyan-400 border-b-2 border-cyan-400 pb-1 text-label-caps" href="#">Network</a>
+<a class="font-space-grotesk tracking-tight text-slate-400 hover:text-white transition-colors text-label-caps" href="#">Batches</a>
+<a class="font-space-grotesk tracking-tight text-slate-400 hover:text-white transition-colors text-label-caps" href="#">Compliance</a>
+<a class="font-space-grotesk tracking-tight text-slate-400 hover:text-white transition-colors text-label-caps" href="#">Analytics</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-400 hover:text-cyan-300 transition-all active:scale-95">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-slate-400 hover:text-cyan-300 transition-all active:scale-95">
+<span class="material-symbols-outlined">shield_lock</span>
+</button>
+<div class="w-10 h-10 rounded-full border border-cyan-500/30 overflow-hidden">
+<img alt="Chief Pharmacist Profile" class="w-full h-full object-cover" data-alt="A professional headshot of a female pharmaceutical executive in a high-tech laboratory environment. She is wearing a modern white lab coat and has a neutral, authoritative expression. The background is softly blurred, showing glowing cyan interface panels and cold blue clinical lighting. The aesthetic is clean, medical, and highly professional, aligned with the dark mode UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZrscnBMfvlvXibhvIxdE8700POc4FLfqKK2Rv8CoL2_YRHlpalrd2fUOmsdyuQ-DqXYVHfndxFemCdz0BIj312pruPTu_MM140hLL15VV63JYqXLZISHHXjrgogUee9ktS72vAID7Af3-8ntj_IzJujzrgF35dzZHDgj5WmhCbn8Nl5xZhacuL9LhRfEFiRHFtfIg4pjCt6uzpr3ckU5F1dLt3NP7h3Oh2PU45nd1veeA60Uivcxs1rHMN9Fnd1P0v0pyTdZ5X0M"/>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<section class="relative min-h-[921px] flex items-center justify-center overflow-hidden px-8">
+<div class="absolute inset-0 z-0">
+<div class="absolute top-1/4 -left-20 w-[500px] h-[500px] bg-secondary-container/20 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-1/4 -right-20 w-[600px] h-[600px] bg-primary-container/10 rounded-full blur-[150px]"></div>
+<img alt="3D Quantum Visualization" class="w-full h-full object-cover opacity-40 mix-blend-screen" data-alt="A sprawling, intricate 3D network visualization representing a quantum blockchain ledger. Floating translucent nodes are interconnected by glowing electric blue and violet lines that pulse with light. The background is a deep, vast digital void with subtle particle effects. The lighting is dramatic, with high-intensity neon cyan highlights on the glass-like geometric structures of the blocks, creating a futuristic, high-tech pharmaceutical supply chain atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOec2-9URwa5yaBZKkhVPAnphdcuPpPBq-ZX4j3mvI_5u_1mERHFB7k3orBj3HP5DMDd0IIaZj5Bhxi3q24JrKRLiYCFOtWaxJGObf4X8scDBIj5c8GbYfumTb2TIMQI1wcWNWIQObR6GlDHJOehEaNyy3x5O8yhM4Srnhjwwko8rvMbu5cCcLMzKclcsoNpDK56W2sBG2QaX2r6ZRp8je-o98uIFSNk4tnh_zatQCUfFwJbN8KPwk7SgigBytqOMsgnzGG7BDvE0"/>
+</div>
+<div class="relative z-10 max-w-5xl mx-auto text-center">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel border border-white/10 mb-8">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim shadow-[0_0_8px_#42e355]"></span>
+<span class="font-label-caps text-tertiary-fixed text-[10px]">MAINNET LIVE: 2.4 MS BLOCK TIME</span>
+</div>
+<h1 class="font-headline-xl text-primary mb-6 leading-none tracking-tighter">
+                    THE QUANTUM STANDARD FOR <br/>
+<span class="gradient-text">PHARMACEUTICAL IMMUTABILITY</span>
+</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">
+                    Secure your global supply chain with institutional-grade blockchain infrastructure. 
+                    Real-time tracking, automated compliance, and cryptographic verification at the molecular level.
+                </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<button class="px-8 py-4 bg-gradient-to-r from-surface-tint to-secondary-container rounded-lg font-headline-md text-on-primary-fixed shadow-lg shadow-surface-tint/20 hover:scale-105 transition-transform">
+                        Launch Global Grid
+                    </button>
+<button class="px-8 py-4 glass-panel border border-white/20 rounded-lg font-headline-md text-primary hover:bg-white/5 transition-all">
+                        View API Protocol
+                    </button>
+</div>
+</div>
+</section>
+<section class="py-xl px-8 relative">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-base">
+<div class="glass-panel p-lg rounded-xl border border-white/5 hover:border-surface-tint/30 transition-all group">
+<div class="mb-6 w-12 h-12 flex items-center justify-center rounded-lg bg-surface-tint/10 text-surface-tint">
+<span class="material-symbols-outlined text-3xl">verified_user</span>
+</div>
+<h3 class="font-headline-md text-primary mb-4">Atomic Verification</h3>
+<p class="text-on-surface-variant font-body-md">Each batch is cryptographically hashed at the point of origin, ensuring 100% tamper-proof pedigree throughout the lifecycle.</p>
+</div>
+<div class="glass-panel p-lg rounded-xl border border-white/5 hover:border-surface-tint/30 transition-all group">
+<div class="mb-6 w-12 h-12 flex items-center justify-center rounded-lg bg-secondary-container/10 text-secondary">
+<span class="material-symbols-outlined text-3xl">account_tree</span>
+</div>
+<h3 class="font-headline-md text-primary mb-4">Dynamic Lineage</h3>
+<p class="text-on-surface-variant font-body-md">Visualize the complete journey from raw materials to patient delivery with a branching ledger of every state change.</p>
+</div>
+<div class="glass-panel p-lg rounded-xl border border-white/5 hover:border-surface-tint/30 transition-all group">
+<div class="mb-6 w-12 h-12 flex items-center justify-center rounded-lg bg-tertiary-container/10 text-tertiary-fixed-dim">
+<span class="material-symbols-outlined text-3xl">terminal</span>
+</div>
+<h3 class="font-headline-md text-primary mb-4">Programmable Escrow</h3>
+<p class="text-on-surface-variant font-body-md">Automate regulatory release and supplier payments via audited smart contracts triggered by validation nodes.</p>
+</div>
+</div>
+</section>
+<section class="py-xl bg-surface-container-lowest/50 border-y border-white/5">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-lg">
+<div class="text-center">
+<p class="font-label-caps text-on-surface-variant mb-2">VALIDATED BATCHES</p>
+<h4 class="font-headline-lg text-surface-tint drop-shadow-[0_0_8px_rgba(0,219,233,0.3)]">42.8M+</h4>
+</div>
+<div class="text-center">
+<p class="font-label-caps text-on-surface-variant mb-2">ACTIVE NODES</p>
+<h4 class="font-headline-lg text-primary drop-shadow-[0_0_8px_rgba(255,255,255,0.2)]">1,248</h4>
+</div>
+<div class="text-center">
+<p class="font-label-caps text-on-surface-variant mb-2">NETWORK UPTIME</p>
+<h4 class="font-headline-lg text-tertiary-fixed-dim drop-shadow-[0_0_8px_rgba(66,227,85,0.3)]">99.999%</h4>
+</div>
+<div class="text-center">
+<p class="font-label-caps text-on-surface-variant mb-2">DATA THROUGHPUT</p>
+<h4 class="font-headline-lg text-secondary drop-shadow-[0_0_8px_rgba(233,179,255,0.3)]">12.5 TB/s</h4>
+</div>
+</div>
+</div>
+</section>
+<section class="py-xl px-8">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col lg:flex-row gap-lg items-center">
+<div class="lg:w-1/2">
+<h2 class="font-headline-lg text-primary mb-8 leading-tight">The Institutional Backbone of Modern Life Sciences</h2>
+<div class="space-y-6">
+<div class="flex gap-4 p-4 glass-panel rounded-lg border border-white/5 hover:bg-white/5 transition-all">
+<span class="material-symbols-outlined text-surface-tint">security</span>
+<div>
+<h5 class="font-headline-md text-primary text-body-lg">HSM Key Management</h5>
+<p class="text-on-surface-variant text-body-md">Hardware-level security for pharmaceutical manufacturers and regulatory bodies.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 glass-panel rounded-lg border border-white/5 hover:bg-white/5 transition-all">
+<span class="material-symbols-outlined text-surface-tint">monitoring</span>
+<div>
+<h5 class="font-headline-md text-primary text-body-lg">Live Node Telemetry</h5>
+<p class="text-on-surface-variant text-body-md">End-to-end observability of the decentralized ledger in real-time.</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 glass-panel rounded-lg border border-white/5 hover:bg-white/5 transition-all">
+<span class="material-symbols-outlined text-surface-tint">hub</span>
+<div>
+<h5 class="font-headline-md text-primary text-body-lg">Interoperability Bridge</h5>
+<p class="text-on-surface-variant text-body-md">Native connectivity to legacy ERP systems and IoT sensor grids.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 relative">
+<div class="aspect-video rounded-xl overflow-hidden glass-panel border border-white/10 shadow-2xl relative">
+<img alt="Institutional Interface" class="w-full h-full object-cover" data-alt="A macro close-up of a high-end server rack in a dark data center, illuminated by glowing cyan and magenta status lights. The lighting is moody and technological, emphasizing precision engineering and high-speed data transfer. Overlaid on the image are ghostly, holographic data visualization charts and blockchain nodes, representing the fusion of physical infrastructure and digital immutability. The overall tone is clinical, secure, and futuristic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgPHjGr3nnpQY_rh7yCSc-p_iL0oDcEVd6OgShsB21WIuP_BWzfcWrcYLp9yzetHHpDxwGsZ75vxSMFXtRyCAm1gRHgcgx5vnYDvOurrfa9xZoX_UTnY3z9KZvX_1q4Z99VhggEdZ_U5fcxhvLfjlwDDpqGYHufoLV8DR7to4ppWPCoMWanZ7OYUypCm-g70tWDCOzBuHluLVnKajy5BStTwLZJN3z_xUefZfv0o_qfJPgJ1nvU5V6hRPdG3Kuc7ffCYthbu8CkyA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="h-1 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-surface-tint w-2/3 shadow-[0_0_10px_#00dbe9]"></div>
+</div>
+<div class="flex justify-between mt-2 font-label-caps text-[10px] text-surface-tint">
+<span>SYSTEM INTEGRITY: OPTIMAL</span>
+<span>SYNCING BLOCK #18,294,201</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="w-full py-12 px-10 flex flex-col md:flex-row justify-between items-center bg-slate-950/80 border-t border-cyan-900/50">
+<div class="mb-8 md:mb-0">
+<span class="text-cyan-400 font-bold font-headline-md">PHARMA-CHAIN</span>
+<p class="font-space-grotesk text-[10px] text-slate-600 mt-2">© 2024 QUANTUM PHARMA BLOCKCHAIN. IMMUTABLE DATA SECURED.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-space-grotesk text-[10px] text-slate-600 hover:text-cyan-300 transition-opacity uppercase font-bold tracking-widest" href="#">Whitepaper</a>
+<a class="font-space-grotesk text-[10px] text-slate-600 hover:text-cyan-300 transition-opacity uppercase font-bold tracking-widest" href="#">Node Explorer</a>
+<a class="font-space-grotesk text-[10px] text-slate-600 hover:text-cyan-300 transition-opacity uppercase font-bold tracking-widest" href="#">API Docs</a>
+<a class="font-space-grotesk text-[10px] text-slate-600 hover:text-cyan-300 transition-opacity uppercase font-bold tracking-widest" href="#">Privacy Protocol</a>
+</div>
+</footer>
+</body></html>

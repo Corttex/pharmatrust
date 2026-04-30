@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PHARMA-CHAIN | Batch Integrity Ledger</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131318;
+            color: #e4e1e9;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .quantum-glow-cyan {
+            filter: drop-shadow(0 0 8px rgba(0, 219, 233, 0.4));
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error": "#690005",
+                      "surface-tint": "#00dbe9",
+                      "secondary-container": "#7d01b1",
+                      "surface-container-lowest": "#0e0e13",
+                      "tertiary-fixed-dim": "#42e355",
+                      "tertiary": "#deffd6",
+                      "primary-container": "#00f0ff",
+                      "inverse-primary": "#006970",
+                      "on-tertiary-fixed": "#002204",
+                      "surface-container-high": "#2a292f",
+                      "error-container": "#93000a",
+                      "on-primary-fixed-variant": "#004f54",
+                      "secondary-fixed": "#f6d9ff",
+                      "primary-fixed": "#7df4ff",
+                      "on-secondary-fixed": "#310048",
+                      "secondary-fixed-dim": "#e9b3ff",
+                      "on-error-container": "#ffdad6",
+                      "error": "#ffb4ab",
+                      "on-tertiary": "#00390a",
+                      "on-surface-variant": "#b9cacb",
+                      "surface-bright": "#39383e",
+                      "inverse-surface": "#e4e1e9",
+                      "surface-container-highest": "#35343a",
+                      "on-secondary-container": "#e5a9ff",
+                      "on-primary-fixed": "#002022",
+                      "on-surface": "#e4e1e9",
+                      "tertiary-container": "#59f766",
+                      "surface-variant": "#35343a",
+                      "inverse-on-surface": "#303036",
+                      "on-secondary": "#510074",
+                      "on-tertiary-fixed-variant": "#005313",
+                      "background": "#131318",
+                      "on-tertiary-container": "#006e1c",
+                      "on-secondary-fixed-variant": "#7200a3",
+                      "outline": "#849495",
+                      "on-primary-container": "#006970",
+                      "primary": "#dbfcff",
+                      "surface-dim": "#131318",
+                      "surface": "#131318",
+                      "primary-fixed-dim": "#00dbe9",
+                      "tertiary-fixed": "#70ff76",
+                      "secondary": "#e9b3ff",
+                      "surface-container-low": "#1b1b20",
+                      "outline-variant": "#3b494b",
+                      "surface-container": "#1f1f25",
+                      "on-primary": "#00363a",
+                      "on-background": "#e4e1e9"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "80px",
+                      "gutter": "24px",
+                      "md": "24px",
+                      "sm": "12px",
+                      "xs": "4px",
+                      "lg": "48px",
+                      "base": "8px",
+                      "margin": "32px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Space Grotesk"],
+                      "headline-xl": ["Space Grotesk"],
+                      "body-lg": ["Manrope"],
+                      "headline-lg": ["Space Grotesk"],
+                      "body-md": ["Manrope"],
+                      "label-caps": ["Space Grotesk"]
+              },
+              "fontSize": {
+                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                      "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="font-body-md text-on-surface bg-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-8 py-4 bg-slate-950/40 backdrop-blur-2xl border-b border-white/10 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)]">
+<div class="font-space-grotesk tracking-tight text-2xl font-bold tracking-tighter text-cyan-400 drop-shadow-[0_0_10px_rgba(0,240,255,0.5)]">PHARMA-CHAIN</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-space-grotesk tracking-tight text-slate-400 hover:text-white transition-colors" href="#">Network</a>
+<a class="font-space-grotesk tracking-tight text-cyan-400 border-b-2 border-cyan-400 pb-1" href="#">Batches</a>
+<a class="font-space-grotesk tracking-tight text-slate-400 hover:text-white transition-colors" href="#">Compliance</a>
+<a class="font-space-grotesk tracking-tight text-slate-400 hover:text-white transition-colors" href="#">Analytics</a>
+</nav>
+<div class="flex items-center space-x-6">
+<div class="relative group">
+<span class="material-symbols-outlined text-slate-400 hover:text-cyan-300 cursor-pointer transition-all">notifications</span>
+<span class="absolute -top-1 -right-1 w-2 h-2 bg-tertiary-container rounded-full animate-pulse"></span>
+</div>
+<span class="material-symbols-outlined text-slate-400 hover:text-cyan-300 cursor-pointer transition-all">shield_lock</span>
+<img alt="Chief Pharmacist Profile" class="w-8 h-8 rounded-full border border-cyan-400/30" data-alt="A professional close-up portrait of a pharmaceutical executive in a clean, modern clinical setting. The lighting is crisp and cool, reflecting a futuristic lab environment. She wears a minimalist white professional garment. The background is a blurred high-tech lab with glowing cyan interfaces, maintaining a dark and sophisticated medical aesthetic with pristine clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjSG1zBjg49yWsSef160yfOhEfLKoqSXbMmzAX34p4H8COWZLjHBiJtIGENFxwF_W5ETlGih_FOnni4qaYjTu8p0ZH4plESliRZAbew-zWdwf_AX1bbtPzi2WOc8PhBwV1gpy13BWKuoQE3F696XBJxPC_rxW-Qfo1eHhpjMi9L5yHGq6JY8UJ1vhE7NBHsCwycGhub6LWOsUVbmoo-WQBcCia94opmlOaz2pUkfCRPvYXraRS0oProJ8Gpu8sLje32RhVau0mgUU"/>
+</div>
+</header>
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-full flex flex-col pt-20 h-screen w-64 border-r border-white/20 bg-black/20 backdrop-blur-3xl shadow-2xl z-40 hidden md:flex">
+<div class="px-6 py-6 border-b border-white/5 mb-4">
+<div class="flex items-center space-x-3">
+<div class="w-10 h-10 rounded bg-cyan-500/20 flex items-center justify-center border border-cyan-500/40">
+<span class="material-symbols-outlined text-cyan-400">qr_code_2</span>
+</div>
+<div>
+<div class="font-space-grotesk uppercase text-xs font-semibold text-white">NODE_0X882</div>
+<div class="text-[10px] text-slate-500 uppercase tracking-widest">Verified Enterprise</div>
+</div>
+</div>
+</div>
+<nav class="flex-1 space-y-1 px-3">
+<a class="flex items-center px-4 py-3 font-space-grotesk uppercase text-xs font-semibold text-slate-500 hover:text-slate-200 hover:bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined mr-3 text-sm" data-icon="public">public</span> Global Grid
+            </a>
+<a class="flex items-center px-4 py-3 font-space-grotesk uppercase text-xs font-semibold bg-cyan-500/10 text-cyan-400 border-r-4 border-cyan-400 transition-all" href="#">
+<span class="material-symbols-outlined mr-3 text-sm" data-icon="inventory_2">inventory_2</span> Inventory
+            </a>
+<a class="flex items-center px-4 py-3 font-space-grotesk uppercase text-xs font-semibold text-slate-500 hover:text-slate-200 hover:bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined mr-3 text-sm" data-icon="account_tree">account_tree</span> Ledger Ops
+            </a>
+<a class="flex items-center px-4 py-3 font-space-grotesk uppercase text-xs font-semibold text-slate-500 hover:text-slate-200 hover:bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined mr-3 text-sm" data-icon="verified_user">verified_user</span> Security
+            </a>
+<a class="flex items-center px-4 py-3 font-space-grotesk uppercase text-xs font-semibold text-slate-500 hover:text-slate-200 hover:bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined mr-3 text-sm" data-icon="account_balance_wallet">account_balance_wallet</span> Vault
+            </a>
+</nav>
+<div class="px-4 mb-8">
+<button class="w-full py-3 bg-gradient-to-r from-cyan-600 to-secondary-container text-white font-label-caps text-[10px] rounded hover:shadow-[0_0_20px_rgba(0,240,255,0.3)] transition-all uppercase tracking-widest">
+                Deploy New Batch
+            </button>
+</div>
+<div class="border-t border-white/5 px-3 py-4 space-y-1">
+<a class="flex items-center px-4 py-2 font-space-grotesk uppercase text-xs font-semibold text-slate-500 hover:text-slate-200 transition-all" href="#">
+<span class="material-symbols-outlined mr-3 text-sm" data-icon="settings">settings</span> Settings
+            </a>
+<a class="flex items-center px-4 py-2 font-space-grotesk uppercase text-xs font-semibold text-slate-500 hover:text-slate-200 transition-all" href="#">
+<span class="material-symbols-outlined mr-3 text-sm" data-icon="help_center">help_center</span> Support
+            </a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="md:ml-64 pt-24 pb-xl px-margin min-h-screen">
+<!-- Dashboard Header -->
+<header class="flex flex-col md:flex-row md:items-end justify-between mb-lg gap-6">
+<div>
+<h1 class="font-headline-lg text-white mb-2">Batch Integrity Ledger</h1>
+<p class="font-body-md text-outline">Real-time supply chain immutable record management.</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="glass-panel px-6 py-4 rounded-xl flex flex-col items-center">
+<span class="text-[10px] font-label-caps text-slate-500 mb-1">AUDIT SCORE</span>
+<span class="font-headline-md text-tertiary-fixed-dim">99.8%</span>
+</div>
+<div class="glass-panel px-6 py-4 rounded-xl flex flex-col items-center">
+<span class="text-[10px] font-label-caps text-slate-500 mb-1">PRINTED UNITS</span>
+<span class="font-headline-md text-primary-fixed-dim">1.24M</span>
+</div>
+<button class="px-8 py-4 bg-primary-container text-on-primary-container font-label-caps rounded-xl hover:brightness-110 active:scale-95 transition-all shadow-lg shadow-cyan-500/20">
+                    CREATE NEW BATCH
+                </button>
+</div>
+</header>
+<!-- Bento Grid Overview -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter mb-lg">
+<!-- Global Map Status -->
+<div class="lg:col-span-8 h-96 relative overflow-hidden glass-panel rounded-xl group">
+<div class="absolute inset-0 z-0 opacity-40 group-hover:opacity-60 transition-opacity duration-700" data-alt="A dark, stylized technological map of the world with glowing cyan and blue data lines connecting major global pharmaceutical hubs. The map is presented in a high-contrast dark mode aesthetic with soft light leaks and neon digital pathways. The mood is vast and interconnected, symbolizing a global decentralized network." style="background: url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&amp;fit=crop&amp;q=80&amp;w=1200') center/cover;"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent z-10"></div>
+<div class="absolute bottom-6 left-6 z-20">
+<h3 class="font-headline-md text-white mb-2">Network Distribution</h3>
+<div class="flex gap-4">
+<div class="flex items-center text-xs font-label-caps text-cyan-400">
+<span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse mr-2"></span>
+                            34 Active Nodes
+                        </div>
+<div class="flex items-center text-xs font-label-caps text-tertiary-fixed-dim">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim mr-2"></span>
+                            Latent Check: 14ms
+                        </div>
+</div>
+</div>
+<div class="absolute top-6 right-6 z-20 flex flex-col gap-2">
+<span class="glass-panel px-3 py-1 text-[10px] font-label-caps text-white rounded">LIVE_FEED_STREAM</span>
+<div class="p-2 glass-panel rounded-lg">
+<span class="material-symbols-outlined text-cyan-400" style="font-size: 20px;">satellite_alt</span>
+</div>
+</div>
+</div>
+<!-- Side Stats Bento -->
+<div class="lg:col-span-4 grid grid-rows-2 gap-gutter">
+<div class="glass-panel p-6 rounded-xl flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-secondary text-3xl">hub</span>
+<span class="text-[10px] font-label-caps text-slate-500">BLOCK_SYNC</span>
+</div>
+<h4 class="font-headline-md text-white">412,892</h4>
+<p class="text-xs text-outline">Blocks confirmed since genesis</p>
+</div>
+<div class="w-full h-1 bg-white/5 rounded-full mt-4 overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary-fixed-dim to-secondary-container w-[78%]"></div>
+</div>
+</div>
+<div class="glass-panel p-6 rounded-xl flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-3xl">verified</span>
+<span class="text-[10px] font-label-caps text-slate-500">SYSTEM_UPTIME</span>
+</div>
+<h4 class="font-headline-md text-white">99.999%</h4>
+<p class="text-xs text-outline">Cluster reliability rating</p>
+</div>
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full border border-white/20 bg-slate-800"></div>
+<div class="w-6 h-6 rounded-full border border-white/20 bg-slate-700"></div>
+<div class="w-6 h-6 rounded-full border border-white/20 bg-slate-600"></div>
+<div class="w-6 h-6 rounded-full border border-white/20 flex items-center justify-center bg-cyan-900 text-[8px]">+12</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Technical Table Listing -->
+<section class="glass-panel rounded-xl overflow-hidden border border-white/10">
+<div class="px-8 py-6 border-b border-white/10 flex justify-between items-center bg-white/5">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-cyan-400">database</span>
+<h2 class="font-headline-md text-white">Integrity Ledger</h2>
+</div>
+<div class="flex items-center gap-3">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-sm">search</span>
+<input class="bg-black/40 border-none rounded-lg pl-10 pr-4 py-2 text-xs text-white focus:ring-1 focus:ring-cyan-500 w-64 font-body-md" placeholder="Filter Lot No..." type="text"/>
+</div>
+<button class="p-2 glass-panel rounded-lg hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-slate-400 text-sm">filter_list</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead class="bg-black/20">
+<tr>
+<th class="px-8 py-5 text-[10px] font-label-caps text-slate-500 border-b border-white/5 uppercase">Lot Number</th>
+<th class="px-8 py-5 text-[10px] font-label-caps text-slate-500 border-b border-white/5 uppercase">Product Spec</th>
+<th class="px-8 py-5 text-[10px] font-label-caps text-slate-500 border-b border-white/5 uppercase">Release Date</th>
+<th class="px-8 py-5 text-[10px] font-label-caps text-slate-500 border-b border-white/5 uppercase">Status</th>
+<th class="px-8 py-5 text-[10px] font-label-caps text-slate-500 border-b border-white/5 uppercase text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-white/5">
+<tr class="hover:bg-white/5 transition-colors group">
+<td class="px-8 py-5 font-space-grotesk text-sm text-cyan-400">#LT-00921-A</td>
+<td class="px-8 py-5">
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-white">Insulin-R Alpha 10mg</span>
+<span class="text-[10px] text-slate-500">Vial-100 / Cold Chain Verified</span>
+</div>
+</td>
+<td class="px-8 py-5 text-sm text-slate-400">2024.05.12 14:20</td>
+<td class="px-8 py-5">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-primary-container/10 border border-primary-container/30 text-[10px] font-label-caps text-primary-container quantum-glow-cyan">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container mr-2 animate-pulse"></span>
+                                    ACTIVE
+                                </span>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="p-2 opacity-0 group-hover:opacity-100 hover:text-cyan-400 transition-all">
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-white/5 transition-colors group">
+<td class="px-8 py-5 font-space-grotesk text-sm text-cyan-400">#LT-00918-B</td>
+<td class="px-8 py-5">
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-white">Cytotox-X Liquid</span>
+<span class="text-[10px] text-slate-500">Injectable / High Bio-Hazard</span>
+</div>
+</td>
+<td class="px-8 py-5 text-sm text-slate-400">2024.05.11 09:15</td>
+<td class="px-8 py-5">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-cyan-900/40 border border-cyan-500/30 text-[10px] font-label-caps text-cyan-300">
+                                    PRINTED
+                                </span>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="p-2 opacity-0 group-hover:opacity-100 hover:text-cyan-400 transition-all">
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-white/5 transition-colors group">
+<td class="px-8 py-5 font-space-grotesk text-sm text-cyan-400">#LT-00892-D</td>
+<td class="px-8 py-5">
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-white">Neuralin-7 Capsule</span>
+<span class="text-[10px] text-slate-500">Oral / Batch 50k units</span>
+</div>
+</td>
+<td class="px-8 py-5 text-sm text-slate-400">Pending</td>
+<td class="px-8 py-5">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-container/10 border border-secondary-container/30 text-[10px] font-label-caps text-secondary">
+                                    DRAFT
+                                </span>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="p-2 opacity-0 group-hover:opacity-100 hover:text-cyan-400 transition-all">
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-white/5 transition-colors group">
+<td class="px-8 py-5 font-space-grotesk text-sm text-cyan-400">#LT-00877-K</td>
+<td class="px-8 py-5">
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-white">Oxigen-Pro 4.0</span>
+<span class="text-[10px] text-slate-500">Inhaler / FDA Export Phase</span>
+</div>
+</td>
+<td class="px-8 py-5 text-sm text-slate-400">2024.05.08 18:45</td>
+<td class="px-8 py-5">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-primary-container/10 border border-primary-container/30 text-[10px] font-label-caps text-primary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container mr-2 animate-pulse"></span>
+                                    ACTIVE
+                                </span>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="p-2 opacity-0 group-hover:opacity-100 hover:text-cyan-400 transition-all">
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-8 py-4 bg-black/20 flex items-center justify-between">
+<span class="text-xs text-slate-500">Showing 4 of 212 Active Batches</span>
+<div class="flex gap-2">
+<button class="p-1 glass-panel rounded hover:bg-white/10"><span class="material-symbols-outlined text-sm">chevron_left</span></button>
+<button class="p-1 glass-panel rounded bg-white/10 text-cyan-400 text-xs px-3">1</button>
+<button class="p-1 glass-panel rounded hover:bg-white/10 text-xs px-3">2</button>
+<button class="p-1 glass-panel rounded hover:bg-white/10"><span class="material-symbols-outlined text-sm">chevron_right</span></button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-10 flex flex-col md:flex-row justify-between items-center bg-slate-950/80 border-t border-cyan-900/50">
+<div class="mb-8 md:mb-0">
+<div class="text-cyan-400 font-bold mb-2 font-space-grotesk tracking-widest">QUANTUM PHARMA BLOCKCHAIN</div>
+<div class="font-space-grotesk text-[10px] text-slate-600 uppercase tracking-widest">© 2024 QUANTUM PHARMA BLOCKCHAIN. IMMUTABLE DATA SECURED.</div>
+</div>
+<div class="flex gap-8">
+<a class="font-space-grotesk text-[10px] text-slate-600 hover:text-cyan-300 transition-opacity duration-300 uppercase tracking-widest" href="#">Whitepaper</a>
+<a class="font-space-grotesk text-[10px] text-slate-600 hover:text-cyan-300 transition-opacity duration-300 uppercase tracking-widest" href="#">Node Explorer</a>
+<a class="font-space-grotesk text-[10px] text-slate-600 hover:text-cyan-300 transition-opacity duration-300 uppercase tracking-widest" href="#">API Docs</a>
+<a class="font-space-grotesk text-[10px] text-cyan-400 underline transition-opacity duration-300 uppercase tracking-widest" href="#">Privacy Protocol</a>
+</div>
+</footer>
+</body></html>

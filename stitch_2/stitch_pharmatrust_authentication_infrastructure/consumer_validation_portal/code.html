@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#f0f1f1",
+                        "outline": "#737780",
+                        "on-primary-fixed-variant": "#1f477b",
+                        "on-tertiary-fixed-variant": "#434847",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "tertiary": "#1b1f1f",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#303434",
+                        "primary-fixed-dim": "#a7c8ff",
+                        "surface-bright": "#f9f9f9",
+                        "primary-container": "#003366",
+                        "primary-fixed": "#d5e3ff",
+                        "surface-tint": "#3a5f94",
+                        "on-tertiary-container": "#999c9c",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#002020",
+                        "surface-container": "#eeeeee",
+                        "tertiary-fixed-dim": "#c4c7c6",
+                        "secondary-container": "#90efef",
+                        "on-primary-container": "#799dd6",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "outline-variant": "#c3c6d1",
+                        "tertiary-fixed": "#e0e3e2",
+                        "on-secondary-container": "#006e6e",
+                        "on-surface-variant": "#43474f",
+                        "surface": "#f9f9f9",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#dadada",
+                        "primary": "#001e40",
+                        "surface-container-highest": "#e2e2e2",
+                        "secondary": "#006a6a",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "background": "#f9f9f9",
+                        "on-surface": "#1a1c1c",
+                        "on-primary-fixed": "#001b3c",
+                        "on-tertiary-fixed": "#181c1c",
+                        "surface-container-low": "#f3f3f4",
+                        "on-background": "#1a1c1c",
+                        "inverse-primary": "#a7c8ff",
+                        "surface-container-high": "#e8e8e8",
+                        "inverse-surface": "#2f3131",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#93f2f2",
+                        "surface-variant": "#e2e2e2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "3rem",
+                        "margin": "32px",
+                        "gutter": "24px",
+                        "xs": "0.5rem",
+                        "lg": "2rem",
+                        "md": "1.5rem",
+                        "base": "4px",
+                        "sm": "1rem"
+                    },
+                    "fontFamily": {
+                        "technical-hash": ["ui-monospace"],
+                        "h2": ["Inter"],
+                        "h1": ["Inter"],
+                        "h3": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "technical-hash": ["14px", {"lineHeight": "1.5", "letterSpacing": "0.05em", "fontWeight": "400"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .scratch-texture {
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 5px, rgba(0,0,0,0.03) 5px, rgba(0,0,0,0.03) 10px);
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 sticky top-0 z-50">
+<nav class="flex justify-between items-center w-full px-6 py-3 max-w-full mx-auto">
+<div class="text-xl font-bold tracking-tighter text-blue-900 dark:text-blue-100">
+                PharmaTrust Chain™
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-slate-500 dark:text-slate-400 font-medium hover:text-blue-700 dark:hover:text-blue-300 transition-colors duration-200 font-sans antialiased text-sm font-semibold tracking-tight" href="#">Platform</a>
+<a class="text-blue-900 dark:text-blue-300 border-b-2 border-blue-900 dark:border-blue-300 pb-1 font-sans antialiased text-sm font-semibold tracking-tight" href="#">Validation</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium hover:text-blue-700 dark:hover:text-blue-300 transition-colors duration-200 font-sans antialiased text-sm font-semibold tracking-tight" href="#">Support</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline">notifications</span>
+<span class="material-symbols-outlined text-outline">account_circle</span>
+</div>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-lg font-label-sm scale-100 active:scale-95 transition-transform">
+                    Enterprise Login
+                </button>
+</div>
+</nav>
+</header>
+<!-- Main Content: Validation Portal -->
+<main class="flex-grow flex flex-col items-center justify-center px-4 py-12">
+<div class="w-full max-w-[1200px] grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Left Hero Section (Visual Context) -->
+<div class="lg:col-span-7 space-y-lg text-left hidden lg:block">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full font-label-sm">
+<span class="material-symbols-outlined text-sm" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+                    Immutable Security Protocol
+                </div>
+<h1 class="font-h1 text-h1 text-primary leading-tight">
+                    Verify Your <br/>Product Integrity.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                    Utilizing blockchain serialization to ensure the medicine in your hand is the same one that left the manufacturer. Scan or enter the details for instant authentication.
+                </p>
+<div class="relative w-full aspect-video rounded-xl overflow-hidden shadow-sm border border-outline-variant">
+<img class="object-cover w-full h-full" data-alt="A clean, pharmaceutical laboratory setting with high-end diagnostic equipment and soft cool lighting. In the foreground, a medicine package with a prominent security label and QR code is positioned on a white sterile surface. The aesthetic is professional, clinical, and reassuring, using a palette of whites and deep blues to convey trust and transparency." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDFb77BYYqPcxR98g2ENSFM22ep0D0AtXPB7_g3kn_APjVmlcbkgk5zYeztyXrwF4-O6lFnH3ygmWS1K9xkfmGdPRgix_hslbfnVG55Y9Ze67WiCu8O-Kjmhxf3jjehd_knc_SczVB6LhRRksBrocaw6dKRvqk4opLUuonI0jhr0Vcs7QZpcHzqvMZQ4ForXtqJz--huZb9N8FNou61FFSnQZWIqAcztniFRwxcVYw4ebX31JJ-_0sWU7Ek6lovFxL_m3ev2RGFGw"/>
+</div>
+</div>
+<!-- Right Validation Card -->
+<div class="lg:col-span-5 w-full">
+<div class="bg-white p-8 rounded-xl border border-slate-200 shadow-sm space-y-md">
+<div class="text-center space-y-xs">
+<span class="material-symbols-outlined text-secondary text-5xl">shield_person</span>
+<h2 class="font-h2 text-h2 text-primary">Validation Portal</h2>
+<p class="font-body-md text-on-surface-variant">Check the QR code or scratch the label on your product.</p>
+</div>
+<form class="space-y-sm mt-md">
+<!-- Lot Number -->
+<div class="space-y-base">
+<label class="font-label-sm text-on-surface-variant block">Lot Number</label>
+<div class="relative">
+<input class="w-full px-4 py-3 bg-surface rounded border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all font-technical-hash text-technical-hash" placeholder="e.g. LOT-2024-8892" type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-outline text-lg">factory</span>
+</div>
+</div>
+<!-- Serial Number -->
+<div class="space-y-base">
+<label class="font-label-sm text-on-surface-variant block">Serial Number (SN)</label>
+<div class="relative">
+<input class="w-full px-4 py-3 bg-surface rounded border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all font-technical-hash text-technical-hash" placeholder="e.g. 9901-XJ-4221" type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-outline text-lg">qr_code_2</span>
+</div>
+</div>
+<!-- Secure Code -->
+<div class="space-y-base">
+<label class="font-label-sm text-on-surface-variant block">Secure Scratch Code</label>
+<div class="relative">
+<input class="w-full px-4 py-3 bg-surface rounded border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all font-technical-hash text-technical-hash" placeholder="8-digit code" type="password"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-outline text-lg">draw</span>
+<div class="absolute inset-y-0 right-10 flex items-center pr-2 pointer-events-none opacity-40">
+<div class="w-8 h-4 scratch-texture border border-outline-variant/20 rounded-sm"></div>
+</div>
+</div>
+</div>
+<!-- Verify Button -->
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-h3 text-body-lg font-bold flex items-center justify-center gap-2 hover:bg-blue-900 transition-colors shadow-md mt-lg" type="submit">
+<span class="material-symbols-outlined">verified</span>
+                            Verify Authenticity
+                        </button>
+</form>
+<!-- Instructional Footer within Card -->
+<div class="pt-sm border-t border-outline-variant/30 mt-sm flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">info</span>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                            By verifying, you access the immutable ledger entry for this batch. Any discrepancies should be reported to the PharmaTrust Global Safety Node immediately.
+                        </p>
+</div>
+</div>
+<!-- Secondary Trust Indicators -->
+<div class="mt-md flex justify-center gap-xl opacity-60 grayscale hover:grayscale-0 transition-all">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">lock</span>
+<span class="text-xs font-bold font-technical-hash">AES-256</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">hub</span>
+<span class="text-xs font-bold font-technical-hash">CHAIN-LINKED</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">gavel</span>
+<span class="text-xs font-bold font-technical-hash">FDA COMPLIANT</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
+<div class="w-full px-8 py-12 flex flex-col md:flex-row justify-between items-center max-w-full mx-auto">
+<div class="flex flex-col gap-2">
+<div class="font-bold text-blue-900 dark:text-blue-50 font-sans">PharmaTrust Chain™</div>
+<p class="text-slate-600 dark:text-slate-400 font-sans text-xs">© 2024 PharmaTrust Chain™ Immutable Integrity. Built on Blockchain.</p>
+</div>
+<div class="flex gap-6 mt-6 md:mt-0">
+<a class="text-slate-500 dark:text-slate-500 hover:text-blue-900 dark:hover:text-blue-200 font-sans text-xs transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-500 hover:text-blue-900 dark:hover:text-blue-200 font-sans text-xs transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-500 hover:text-blue-900 dark:hover:text-blue-200 font-sans text-xs transition-colors" href="#">Compliance</a>
+<a class="text-slate-500 dark:text-slate-500 hover:text-blue-900 dark:hover:text-blue-200 font-sans text-xs transition-colors" href="#">Security Whitepaper</a>
+</div>
+</div>
+</footer>
+</body></html>

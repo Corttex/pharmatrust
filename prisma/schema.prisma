@@ -1,0 +1,71 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String    @id @default(uuid())
+  email         String    @unique
+  name          String?
+  passwordHash  String
+  role          String    @default("USER")
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  sessions      Session[]
+  auditLogs     AuditLog[]
+}
+
+model Session {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  token     String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+}
+
+model Batch {
+  id            String    @id @default(uuid())
+  batchId       String    @unique // Readable ID like BATCH-2024-X
+  productName   String
+  manufacturingDate DateTime
+  expiryDate    DateTime
+  status        String    @default("DRAFT") // DRAFT, PRINTED, SEALED, RECALLED
+  totalUnits    Int
+  blockchainHash String?  @unique
+  units         Unit[]
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model Unit {
+  id            String    @id @default(uuid())
+  serialNumber  String    @unique // GS1 compliant SN
+  batchId       String
+  batch         Batch     @relation(fields: [batchId], references: [id])
+  status        String    @default("MANUFACTURED") // MANUFACTURED, IN_TRANSIT, DELIVERED, AUTHENTICATED, FLAGGED
+  currentLocation String?
+  digitalTwinHash String? @unique
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model AuditLog {
+  id            String    @id @default(uuid())
+  userId        String?
+  user          User?     @relation(fields: [userId], references: [id])
+  event         String
+  description   String
+  type          String    @default("INFO") // INFO, WARNING, SECURITY, SYSTEM
+  ipAddress     String?
+  userAgent     String?
+  timestamp     DateTime  @default(now())
+  metadata      Json?
+}

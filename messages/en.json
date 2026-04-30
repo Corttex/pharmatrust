@@ -1,0 +1,55 @@
+{
+  "Index": {
+    "title": "Sathya PharmaTrust",
+    "subtitle": "Universal Pharmaceutical Authentication Infrastructure",
+    "description": "Protecting lives through immutable traceability on Blockchain.",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+    "heroTitle": "Immutable Integrity for Pharma.",
+    "heroDesc": "The global standard for pharmaceutical authentication. Cryptographically anchor every unit to an unchangeable ledger from production to patient.",
+    "enterpriseAccess": "Enterprise Access"
+  },
+  "Auth": {
+    "login": "Login",
+    "email": "Institutional Email",
+    "password": "Access Key (Password)",
+    "submit": "Access System",
+    "remember": "Remember access",
+    "forgot": "Forgot password",
+    "noAccount": "Don't have a license?",
+    "requestDemo": "Request a Demo"
+  },
+  "Dashboard": {
+    "welcome": "Welcome to Command Center",
+    "activeBatches": "Active Batches",
+    "totalUnits": "Total Units",
+    "validationRate": "Validation Rate",
+    "fraudDetection": "Fraud Detection",
+    "networkActivity": "Global Network Activity",
+    "recentAlerts": "Recent Critical Alerts",
+    "ledgerStatus": "Ledger Status",
+    "blockchainSync": "Blockchain Sync Active"
+  },
+  "Sidebar": {
+    "commandCenter": "Command Center",
+    "dashboard": "Overview",
+    "batches": "Batch Ledger",
+    "units": "Unit Tracking",
+    "analytics": "Network Stats",
+    "protocol": "Global Protocol",
+    "nodes": "Nodes",
+    "validators": "Validators",
+    "governance": "Governance",
+    "security": "Security",
+    "ecosystem": "Ecosystem",
+    "compliance": "Compliance",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "sla": "SLA Agreement",
+    "resources": "Resources",
+    "devPortal": "Dev Portal",
+    "contact": "Contact Support",
+    "settings": "Settings",
+    "logout": "Logout Node"
+  }
+}

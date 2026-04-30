@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PHARMA-CHAIN | Digital Certificate of Authenticity</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .quantum-glow {
+            box-shadow: 0 0 20px rgba(0, 219, 233, 0.15);
+        }
+        body {
+            background: radial-gradient(circle at top right, #1b1b20, #131318);
+            min-height: 100vh;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#690005",
+                        "surface-tint": "#00dbe9",
+                        "secondary-container": "#7d01b1",
+                        "surface-container-lowest": "#0e0e13",
+                        "tertiary-fixed-dim": "#42e355",
+                        "tertiary": "#deffd6",
+                        "primary-container": "#00f0ff",
+                        "inverse-primary": "#006970",
+                        "on-tertiary-fixed": "#002204",
+                        "surface-container-high": "#2a292f",
+                        "error-container": "#93000a",
+                        "on-primary-fixed-variant": "#004f54",
+                        "secondary-fixed": "#f6d9ff",
+                        "primary-fixed": "#7df4ff",
+                        "on-secondary-fixed": "#310048",
+                        "secondary-fixed-dim": "#e9b3ff",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "on-tertiary": "#00390a",
+                        "on-surface-variant": "#b9cacb",
+                        "surface-bright": "#39383e",
+                        "inverse-surface": "#e4e1e9",
+                        "surface-container-highest": "#35343a",
+                        "on-secondary-container": "#e5a9ff",
+                        "on-primary-fixed": "#002022",
+                        "on-surface": "#e4e1e9",
+                        "tertiary-container": "#59f766",
+                        "surface-variant": "#35343a",
+                        "inverse-on-surface": "#303036",
+                        "on-secondary": "#510074",
+                        "on-tertiary-fixed-variant": "#005313",
+                        "background": "#131318",
+                        "on-tertiary-container": "#006e1c",
+                        "on-secondary-fixed-variant": "#7200a3",
+                        "outline": "#849495",
+                        "on-primary-container": "#006970",
+                        "primary": "#dbfcff",
+                        "surface-dim": "#131318",
+                        "surface": "#131318",
+                        "primary-fixed-dim": "#00dbe9",
+                        "tertiary-fixed": "#70ff76",
+                        "secondary": "#e9b3ff",
+                        "surface-container-low": "#1b1b20",
+                        "outline-variant": "#3b494b",
+                        "surface-container": "#1f1f25",
+                        "on-primary": "#00363a",
+                        "on-background": "#e4e1e9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "80px",
+                        "gutter": "24px",
+                        "md": "24px",
+                        "sm": "12px",
+                        "xs": "4px",
+                        "lg": "48px",
+                        "base": "8px",
+                        "margin": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Space Grotesk"],
+                        "headline-xl": ["Space Grotesk"],
+                        "body-lg": ["Manrope"],
+                        "headline-lg": ["Space Grotesk"],
+                        "body-md": ["Manrope"],
+                        "label-caps": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-8 py-4 bg-slate-950/40 backdrop-blur-2xl border-b border-white/10">
+<div class="text-2xl font-bold tracking-tighter text-cyan-400 drop-shadow-[0_0_10px_rgba(0,240,255,0.5)] font-headline-md">
+            PHARMA-CHAIN
+        </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-space-grotesk tracking-tight text-slate-400 hover:text-white transition-colors" href="#">Network</a>
+<a class="font-space-grotesk tracking-tight text-slate-400 hover:text-white transition-colors" href="#">Batches</a>
+<a class="font-space-grotesk tracking-tight text-cyan-400 border-b-2 border-cyan-400 pb-1" href="#">Compliance</a>
+<a class="font-space-grotesk tracking-tight text-slate-400 hover:text-white transition-colors" href="#">Analytics</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-surface-tint">notifications</span>
+<span class="material-symbols-outlined text-surface-tint">shield_lock</span>
+<img alt="Profile" class="w-8 h-8 rounded-full border border-surface-tint/30" data-alt="A professional digital avatar of a high-ranking pharmaceutical executive, featuring clean clinical lines and a futuristic tech-inspired outfit. The lighting is crisp and cool-toned, dominated by icy blues and deep blacks to match a quantum-tech laboratory aesthetic. The portrait is minimalist yet authoritative, conveying trust and medical expertise in a decentralized digital age." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm_9-2O0eX4s02-GjmkgHgYJak7OIARZZlZhDvCB93g_XJ5WoVq7khGL0agYcdyf70kzsSGHncxlnEyFE-IqhWz0UJ8AQEJiXxjnKz59PesZW4Q4Vn7HVX7U6RbQk-9b77v3jg4IBHt74IVpPc0LhUZ5qruy_nzdYpvlUa8rSRcP4RsE_o4JV1J5Z2lYd4Ea2sg5lOUY-Rt9JAoujSoqp0AtjtwYTzkNsbWUf74hUkrGE-2R3-Er916QK9c3u4w_zz1Yg_9MCo1fE"/>
+</div>
+</nav>
+<!-- Side Navigation -->
+<aside class="fixed left-0 top-0 h-full flex flex-col pt-24 bg-black/20 backdrop-blur-3xl border-r border-white/10 w-64 hidden xl:flex">
+<div class="px-6 mb-8">
+<div class="flex items-center gap-3 p-3 bg-white/5 rounded-xl border border-white/10">
+<div class="w-10 h-10 bg-gradient-to-br from-surface-tint to-secondary-container rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">qr_code_2</span>
+</div>
+<div>
+<div class="font-headline-md text-xs text-surface-tint uppercase tracking-widest">NODE_0X882</div>
+<div class="text-[10px] text-slate-500 uppercase">Verified Enterprise</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-4 px-8 py-3 text-slate-500 hover:text-slate-200 hover:bg-white/5 transition-all cursor-pointer">
+<span class="material-symbols-outlined">public</span>
+<span class="font-label-caps text-xs">Global Grid</span>
+</div>
+<div class="flex items-center gap-4 px-8 py-3 text-slate-500 hover:text-slate-200 hover:bg-white/5 transition-all cursor-pointer">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-label-caps text-xs">Inventory</span>
+</div>
+<div class="flex items-center gap-4 px-8 py-3 bg-cyan-500/10 text-cyan-400 border-r-4 border-cyan-400 transition-all cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_tree</span>
+<span class="font-label-caps text-xs">Ledger Ops</span>
+</div>
+<div class="flex items-center gap-4 px-8 py-3 text-slate-500 hover:text-slate-200 hover:bg-white/5 transition-all cursor-pointer">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="font-label-caps text-xs">Security</span>
+</div>
+</div>
+<div class="mt-auto pb-12 flex flex-col gap-1">
+<div class="px-6 mb-4">
+<button class="w-full py-3 bg-gradient-to-r from-surface-tint to-secondary-container text-white font-label-caps text-[10px] rounded-lg quantum-glow hover:opacity-90 transition-all">
+                    Deploy New Batch
+                </button>
+</div>
+<div class="flex items-center gap-4 px-8 py-3 text-slate-500 hover:text-slate-200 transition-all cursor-pointer">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-caps text-xs">Settings</span>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="xl:pl-64 pt-24 pb-20 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div class="space-y-2">
+<div class="flex items-center gap-2">
+<span class="h-px w-8 bg-surface-tint"></span>
+<span class="font-label-caps text-surface-tint uppercase tracking-[0.2em]">Provenance Record</span>
+</div>
+<h1 class="font-headline-xl text-primary leading-tight">Digital Certificate of Authenticity</h1>
+</div>
+<div class="flex flex-col items-end">
+<div class="glass-panel px-6 py-4 rounded-xl border border-surface-tint/20 flex items-center gap-4 quantum-glow">
+<div class="relative">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-4xl" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="absolute top-0 right-0 w-3 h-3 bg-tertiary-fixed-dim rounded-full animate-pulse border-2 border-background"></span>
+</div>
+<div>
+<div class="font-label-caps text-[10px] text-tertiary uppercase">Status</div>
+<div class="font-headline-md text-sm text-white tracking-widest">AUTHENTIC</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Product Card -->
+<div class="md:col-span-8 glass-panel rounded-2xl overflow-hidden relative group">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-tint/5 to-transparent opacity-50"></div>
+<div class="relative p-8 flex flex-col md:flex-row gap-8">
+<div class="w-full md:w-1/3 aspect-square glass-panel rounded-xl flex items-center justify-center overflow-hidden border border-white/5">
+<img alt="Product" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A macro photograph of high-end pharmaceutical packaging featuring holographic security seals and minimalist typographic design. The lighting is cinematic, utilizing cold cyan rim lighting and deep shadows to create a premium, high-tech aesthetic. The scene is clean, sterile, and professional, emphasizing the immutable security of the product in a dark, clinical laboratory environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMVgPs7yfgs1K8VdDtAy-75QnMkoDhWPegHK65Ean4iMTKNjO6_4wsdy0OKs53YJsMoTE_mlLy-r7oIAYfs-gsm9sbhH9SeVCyozIr6Bd7YkSZkynAgASxEvpqBFCP4wnn_MX8l0FTGw9AIij0u43bEn83Ri9iT3uBtXF26vurcXurUTew74-M0MikkRc7-DIUHexKjQRUUvnrG7LjtzfVK3xbzPCXLphulOfT0AHMMJsADVX_MX3l9TUKRbAECevq1s5_V9fd7No"/>
+</div>
+<div class="flex-1 space-y-6">
+<div class="space-y-2">
+<h2 class="font-headline-lg text-white">NEURO-REGEN ALPHA V.4</h2>
+<p class="text-slate-400 font-body-md">Precision-engineered molecular regenerative compound for advanced neural pathway restoration. Blockchain verified at source.</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-1">
+<div class="text-slate-500 font-label-caps text-[10px] uppercase">Serial Number</div>
+<div class="text-white font-headline-md text-sm tracking-widest">PHX-992-QX8-2024</div>
+</div>
+<div class="space-y-1">
+<div class="text-slate-500 font-label-caps text-[10px] uppercase">Batch ID</div>
+<div class="text-white font-headline-md text-sm tracking-widest">B-00821-DELTA</div>
+</div>
+<div class="space-y-1">
+<div class="text-slate-500 font-label-caps text-[10px] uppercase">Expiration</div>
+<div class="text-white font-headline-md text-sm tracking-widest">OCT 2029</div>
+</div>
+<div class="space-y-1">
+<div class="text-slate-500 font-label-caps text-[10px] uppercase">Storage</div>
+<div class="text-white font-headline-md text-sm tracking-widest">CRYOGENIC -18°C</div>
+</div>
+</div>
+<button class="mt-4 px-8 py-3 glass-panel rounded-lg border border-surface-tint/30 text-surface-tint font-label-caps text-xs flex items-center gap-2 hover:bg-surface-tint/10 transition-all">
+<span class="material-symbols-outlined text-sm">database</span>
+                            View Blockchain Proof
+                        </button>
+</div>
+</div>
+</div>
+<!-- Security Hash Block -->
+<div class="md:col-span-4 glass-panel p-6 rounded-2xl border-l-4 border-surface-tint flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md text-white text-lg mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-surface-tint">fingerprint</span>
+                        Identity Hash
+                    </h3>
+<div class="bg-black/40 p-4 rounded-lg font-mono text-[10px] text-surface-tint break-all leading-relaxed">
+                        0x71C7656EC7ab88b098defB751B7401B5f6d8976F...5d41402abc4b2a76b9719d911017c592
+                    </div>
+</div>
+<div class="mt-6 pt-6 border-t border-white/10 space-y-4">
+<div class="flex justify-between items-center text-xs">
+<span class="text-slate-500 font-label-caps uppercase">Network Latency</span>
+<span class="text-tertiary font-headline-md text-[10px]">2ms</span>
+</div>
+<div class="w-full h-1 bg-white/5 rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-surface-tint to-secondary-container w-3/4 animate-pulse"></div>
+</div>
+<div class="text-[10px] text-slate-500 flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim"></span>
+                        LIVE BLOCKCHAIN SYNC ACTIVE
+                    </div>
+</div>
+</div>
+<!-- Chain of Custody Timeline -->
+<div class="md:col-span-12 glass-panel p-8 rounded-2xl relative">
+<h3 class="font-headline-lg text-2xl text-white mb-12">Chain of Custody</h3>
+<div class="relative flex flex-col space-y-12 before:absolute before:left-[11px] md:before:left-1/2 before:top-4 before:h-[calc(100%-32px)] before:w-px before:bg-gradient-to-b before:from-surface-tint before:via-surface-tint/20 before:to-transparent">
+<!-- Entry 1 -->
+<div class="relative flex flex-col md:flex-row items-start md:items-center justify-between w-full">
+<div class="md:w-[45%] pl-10 md:pl-0 md:text-right">
+<div class="text-surface-tint font-label-caps text-[10px] uppercase mb-1">Jan 12, 2024 • 08:34 UTC</div>
+<h4 class="text-white font-headline-md text-sm mb-1">Manufacturer Validation</h4>
+<p class="text-slate-500 text-xs font-body-md">Genesis block created at Bio-Tech Nexus Plant 7. Batch confirmed Grade-A purity.</p>
+</div>
+<div class="absolute left-0 md:left-1/2 md:-translate-x-1/2 w-6 h-6 rounded-full glass-panel border border-surface-tint flex items-center justify-center z-10 bg-background">
+<div class="w-2 h-2 rounded-full bg-surface-tint shadow-[0_0_8px_#00dbe9]"></div>
+</div>
+<div class="md:w-[45%] pl-10 md:pl-0">
+<span class="inline-block px-2 py-1 bg-surface-tint/10 rounded text-surface-tint text-[10px] font-mono border border-surface-tint/20">NODE_ID: BTX_007</span>
+</div>
+</div>
+<!-- Entry 2 -->
+<div class="relative flex flex-col md:flex-row items-start md:items-center justify-between w-full">
+<div class="md:w-[45%] pl-10 md:pl-0 md:text-right order-2 md:order-1">
+<span class="inline-block px-2 py-1 bg-surface-tint/10 rounded text-surface-tint text-[10px] font-mono border border-surface-tint/20">TXID: 0x82...f9a</span>
+</div>
+<div class="absolute left-0 md:left-1/2 md:-translate-x-1/2 w-6 h-6 rounded-full glass-panel border border-surface-tint/30 flex items-center justify-center z-10 bg-background">
+<div class="w-1 h-1 rounded-full bg-slate-600"></div>
+</div>
+<div class="md:w-[45%] pl-10 md:pl-0 order-1 md:order-2">
+<div class="text-surface-tint font-label-caps text-[10px] uppercase mb-1">Jan 14, 2024 • 14:22 UTC</div>
+<h4 class="text-white font-headline-md text-sm mb-1">Distribution Handover</h4>
+<p class="text-slate-500 text-xs font-body-md">Cold-chain logistics initiated. Secured transport via Global Pharma-Link Transits.</p>
+</div>
+</div>
+<!-- Entry 3 -->
+<div class="relative flex flex-col md:flex-row items-start md:items-center justify-between w-full">
+<div class="md:w-[45%] pl-10 md:pl-0 md:text-right">
+<div class="text-surface-tint font-label-caps text-[10px] uppercase mb-1">Jan 15, 2024 • 09:15 UTC</div>
+<h4 class="text-white font-headline-md text-sm mb-1">Final Validation</h4>
+<p class="text-slate-500 text-xs font-body-md">Smart contract execution complete. Recipient credentials confirmed and sealed.</p>
+</div>
+<div class="absolute left-0 md:left-1/2 md:-translate-x-1/2 w-6 h-6 rounded-full glass-panel border border-tertiary flex items-center justify-center z-10 bg-background">
+<span class="material-symbols-outlined text-tertiary text-xs" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="md:w-[45%] pl-10 md:pl-0">
+<span class="inline-block px-2 py-1 bg-tertiary/10 rounded text-tertiary text-[10px] font-mono border border-tertiary/20">IMMUTABLE SEAL APPLIED</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-10 flex flex-col md:flex-row justify-between items-center bg-slate-950/80 border-t border-white/10 font-space-grotesk text-[10px] mono">
+<div class="text-cyan-400 font-bold mb-4 md:mb-0">
+            © 2024 QUANTUM PHARMA BLOCKCHAIN. IMMUTABLE DATA SECURED.
+        </div>
+<div class="flex gap-8">
+<a class="text-slate-600 hover:text-cyan-300 transition-opacity duration-300" href="#">Whitepaper</a>
+<a class="text-slate-600 hover:text-cyan-300 transition-opacity duration-300" href="#">Node Explorer</a>
+<a class="text-slate-600 hover:text-cyan-300 transition-opacity duration-300" href="#">API Docs</a>
+<a class="text-cyan-400 underline transition-opacity duration-300" href="#">Privacy Protocol</a>
+</div>
+</footer>
+</body></html>

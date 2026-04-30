@@ -1,0 +1,19 @@
+{
+  "Index": {
+    "title": "PharmaTrust Chain™",
+    "subtitle": "Infraestructura Universal para Autenticação Farmacéutica",
+    "description": "Protegiendo vidas mediante trazabilidad inmutable en Blockchain.",
+    "getStarted": "Empezar Ahora",
+    "learnMore": "Saber Más"
+  },
+  "Auth": {
+    "login": "Iniciar Sesión",
+    "email": "Correo Institucional",
+    "password": "Clave de Acceso (Contraseña)",
+    "submit": "Acceder al Sistema",
+    "remember": "Recordarme",
+    "forgot": "Olvidé mi contraseña",
+    "noAccount": "¿Não tiene una licencia?",
+    "requestDemo": "Solicitar una Demo"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "Index": {
+    "title": "Sathya PharmaTrust",
+    "subtitle": "Infrastructure universelle d'authentification pharmaceutique",
+    "description": "Protéger des vies grâce à une traçabilité immuable sur la Blockchain.",
+    "getStarted": "Commencer",
+    "learnMore": "En savoir plus",
+    "heroTitle": "Intégrité immuable pour la pharmacie.",
+    "heroDesc": "La norme mondiale pour l'authentification pharmaceutique. Ancrez chaque unité à un registre immuable de la production au patient.",
+    "enterpriseAccess": "Accès Entreprise"
+  },
+  "Auth": {
+    "login": "Connexion",
+    "email": "E-mail institutionnel",
+    "password": "Clé d'accès (Mot de passe)",
+    "submit": "Accéder au système",
+    "remember": "Se souvenir de moi",
+    "forgot": "Mot de passe oublié ?",
+    "noAccount": "Vous n'avez pas de licence ?",
+    "requestDemo": "Demander une démo"
+  },
+  "Dashboard": {
+    "welcome": "Bienvenue au Centre de Commande",
+    "activeBatches": "Lots Actifs",
+    "totalUnits": "Unités Totales",
+    "validationRate": "Taux de Validation",
+    "fraudDetection": "Détection de Fraude",
+    "networkActivity": "Activité du Réseau Mondial",
+    "recentAlerts": "Alertes Critiques Récentes",
+    "ledgerStatus": "État du Registre",
+    "blockchainSync": "Synchro Blockchain Active"
+  },
+  "Sidebar": {
+    "overview": "Aperçu",
+    "batches": "Gestion des Lots",
+    "graphicsAutomation": "Automatisation Graphique",
+    "settings": "Paramètres",
+    "units": "Unités Sérialisées",
+    "supplyChain": "Chaîne d'Approvisionnement",
+    "analytics": "Intelligence de Données",
+    "compliance": "Conformité FDA/EMA",
+    "audit": "Logs d'Audit"
+  }
+}
