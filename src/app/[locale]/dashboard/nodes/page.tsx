@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Network, Server, Activity, Shield, Globe, Cpu } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
@@ -109,3 +109,4 @@ export default function NodesPage() {
     </div>
   );
 }
+

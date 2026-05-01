@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Gavel, Scale, ShieldAlert, Globe, ChevronRight } from 'lucide-react';
 import { Link } from '@/i18n/routing';
 
@@ -29,7 +29,7 @@ export default function TermsPage() {
             Terms of <span className="text-primary">Service</span>
           </h1>
           <p className="text-xl text-muted-foreground font-medium max-w-2xl leading-relaxed">
-            Operating within the Sathya PharmaTrust™ ecosystem requires adherence to international pharmaceutical standards and cryptographic integrity.
+            Operating within the METRIX CHAIN� PharmaTrust™ ecosystem requires adherence to international pharmaceutical standards and cryptographic integrity.
           </p>
           <div className="mt-8 flex items-center gap-4 text-xs font-bold text-muted-foreground uppercase tracking-widest">
             <span>Effective Date: April 30, 2024</span>
@@ -47,7 +47,7 @@ export default function TermsPage() {
             </h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                By accessing the Sathya PharmaTrust platform or deploying a node on our network, you agree to be bound by these Terms of Service. This platform is intended exclusively for authorized pharmaceutical entities, including manufacturers, distributors, and certified pharmacies.
+                By accessing the METRIX CHAIN� PharmaTrust platform or deploying a node on our network, you agree to be bound by these Terms of Service. This platform is intended exclusively for authorized pharmaceutical entities, including manufacturers, distributors, and certified pharmacies.
               </p>
               <p>
                 Unauthorized use of our API or ledger infrastructure is strictly prohibited and may result in immediate cryptographic blacklisting and legal action under the International Medical Products Anti-Counterfeiting Taskforce (IMPACT) guidelines.
@@ -61,7 +61,7 @@ export default function TermsPage() {
               <div className="p-8 rounded-3xl bg-white/5 border border-white/5">
                 <h3 className="text-xs font-black uppercase tracking-widest text-primary mb-4">Immutable Responsibility</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">
-                  Users are solely responsible for the data they commit to the ledger. Once written, records are immutable. Sathya PharmaTrust cannot undo or alter legitimate blockchain transactions.
+                  Users are solely responsible for the data they commit to the ledger. Once written, records are immutable. METRIX CHAIN� PharmaTrust cannot undo or alter legitimate blockchain transactions.
                 </p>
               </div>
               <div className="p-8 rounded-3xl bg-white/5 border border-white/5">
@@ -80,7 +80,7 @@ export default function TermsPage() {
             </h2>
             <ul className="space-y-4">
               {[
-                'Attempting to reverse-engineer the Sathya immutable consensus algorithm.',
+                'Attempting to reverse-engineer the METRIX CHAIN� immutable consensus algorithm.',
                 'Submitting false or manipulated clinical data to the ledger.',
                 'Using the platform to distribute non-certified or expired medical products.',
                 'Disrupting the synchronization of other authorized network nodes.'
@@ -100,10 +100,10 @@ export default function TermsPage() {
             </h2>
             <div className="space-y-4 text-sm text-muted-foreground leading-relaxed">
               <p>
-                Sathya PharmaTrust provides infrastructure "as is." While we maintain 99.99% uptime (see SLA), we are not liable for business interruptions caused by regional internet outages, hardware failures at the user node, or incorrect data entry by authorized users.
+                METRIX CHAIN� PharmaTrust provides infrastructure "as is." While we maintain 99.99% uptime (see SLA), we are not liable for business interruptions caused by regional internet outages, hardware failures at the user node, or incorrect data entry by authorized users.
               </p>
               <p>
-                In no event shall Sathya PharmaTrust be liable for indirect, incidental, or consequential damages arising from the use of the immutable ledger.
+                In no event shall METRIX CHAIN� PharmaTrust be liable for indirect, incidental, or consequential damages arising from the use of the immutable ledger.
               </p>
             </div>
           </section>
@@ -112,7 +112,7 @@ export default function TermsPage() {
         {/* Footer Link */}
         <div className="mt-32 pt-12 border-t border-white/5 text-center">
           <p className="text-[10px] font-black uppercase tracking-[0.4em] text-muted-foreground mb-8">
-             © 2024 - 2026 Sathya PharmaTrust. Immutable Integrity. Powered by SathyaChain.
+             © 2024 - 2026 METRIX CHAIN� PharmaTrust. Immutable Integrity. Powered by METRIX CHAIN�.
           </p>
           <div className="flex justify-center gap-8">
             <Link href="/privacy" className="text-xs font-bold text-muted-foreground hover:text-primary transition-colors uppercase tracking-widest">Privacy Policy</Link>
@@ -123,3 +123,4 @@ export default function TermsPage() {
     </div>
   );
 }
+

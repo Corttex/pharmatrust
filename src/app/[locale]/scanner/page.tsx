@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React, { useState, useEffect } from 'react';
 import { QrCode, ShieldCheck, Camera, X, Loader2, AlertCircle } from 'lucide-react';
@@ -28,7 +28,7 @@ export default function ScannerPage() {
           <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center shadow-premium">
             <ShieldCheck className="text-primary-foreground w-6 h-6" />
           </div>
-          <h1 className="text-2xl font-black font-space tracking-tighter">Sathya <span className="text-primary">PharmaTrust</span></h1>
+          <h1 className="text-2xl font-black font-space tracking-tighter">METRIX CHAIN� <span className="text-primary">PharmaTrust</span></h1>
         </div>
 
         {/* Scanner Window */}
@@ -40,7 +40,7 @@ export default function ScannerPage() {
               </div>
               <h2 className="text-xl font-black mb-2">Ready to Scan</h2>
               <p className="text-xs text-muted-foreground font-bold uppercase tracking-widest leading-relaxed">
-                Position the Sathya Secure QR code within the frame
+                Position the METRIX CHAIN� Secure QR code within the frame
               </p>
             </div>
           )}
@@ -112,7 +112,7 @@ export default function ScannerPage() {
 
         {/* Trust Badge */}
         <div className="mt-12 flex flex-col items-center gap-4 opacity-50">
-          <p className="text-[9px] font-black uppercase tracking-[0.3em] text-muted-foreground">Powered by Sathya Immutable Ledger</p>
+          <p className="text-[9px] font-black uppercase tracking-[0.3em] text-muted-foreground">Powered by METRIX CHAIN� Immutable Ledger</p>
           <div className="flex gap-4">
             <div className="w-1.5 h-1.5 rounded-full bg-white/20"></div>
             <div className="w-1.5 h-1.5 rounded-full bg-white/20"></div>
@@ -123,3 +123,4 @@ export default function ScannerPage() {
     </div>
   );
 }
+

@@ -1,6 +1,6 @@
-{
+﻿{
   "Index": {
-    "title": "Sathya PharmaTrust",
+    "title": "METRIX CHAIN� PharmaTrust",
     "subtitle": "Infraestrutura Universal de Autenticação Farmacêutica",
     "description": "Protegendo vidas através da rastreabilidade imutável em Blockchain.",
     "commandCenter": "Centro de Comando",
@@ -14,7 +14,7 @@
     "heroTitle1": "Protegendo",
     "heroTitle2": "Medicamentos",
     "heroTitle3": "Globalmente.",
-    "heroDesc": "Sathya PharmaTrust™ utiliza criptografia avançada e tecnologia de ledger descentralizado para eliminar medicamentos falsificados da cadeia de suprimentos global.",
+    "heroDesc": "METRIX CHAIN� PharmaTrust™ utiliza criptografia avançada e tecnologia de ledger descentralizado para eliminar medicamentos falsificados da cadeia de suprimentos global.",
     "heroBadge": "Imutável. Transparente. Verificado.",
     "stats": {
       "authenticated": "Total Autenticado",
@@ -27,7 +27,7 @@
       "quantumHardened": "Resistência Quântica"
     },
     "ecosystemTitle": "Integração do Ecossistema Industrial",
-    "ecosystemDesc": "Sathya PharmaTrust conecta-se diretamente ao seu chão de fábrica, fornecendo serialização em tempo real e prova criptográfica automatizada para cada unidade produzida.",
+    "ecosystemDesc": "METRIX CHAIN� PharmaTrust conecta-se diretamente ao seu chão de fábrica, fornecendo serialização em tempo real e prova criptográfica automatizada para cada unidade produzida.",
     "automationTitle": "Automação RIP Direta",
     "automationDesc": "Conecte-se diretamente a impressoras industriais (ZPL/EPL) para gerar códigos QR dinâmicos com hashes criptográficos incorporados instantaneamente.",
     "custodyTitle": "Custódia Descentralizada",
@@ -39,13 +39,13 @@
     "zkProofs": "Provas de Conhecimento Zero",
     "zkProofsDesc": "Verifique a autenticidade do produto sem expor dados confidenciais do lote.",
     "immutableLedger": "Ledger Imutável",
-    "immutableLedgerDesc": "Construído sobre SathyaChain, os registros não podem ser alterados ou excluídos após a sincronização.",
+    "immutableLedgerDesc": "Construído sobre METRIX CHAIN�, os registros não podem ser alterados ou excluídos após a sincronização.",
     "apiIntegration": "Integração de API",
     "apiIntegrationDesc": "SDKs fáceis de usar para sistemas ERP e de Gerenciamento de Armazém existentes.",
     "strategicAlliance": "Aliança Estratégica",
     "certifiedPartners": "Parceiros Globais Certificados",
-    "footerDesc": "Protegendo a cadeia de suprimentos farmacêutica através da descentralização e prova matemática. Construído pela SathyaChain para um amanhã mais seguro.",
-    "copyright": "© 2024 - 2026 Sathya PharmaTrust. Integridade Imutável. Impulsionado por SathyaChain."
+    "footerDesc": "Protegendo a cadeia de suprimentos farmacêutica através da descentralização e prova matemática. Construído pela METRIX CHAIN� para um amanhã mais seguro.",
+    "copyright": "© 2024 - 2026 METRIX CHAIN� PharmaTrust. Integridade Imutável. Impulsionado por METRIX CHAIN�."
   },
   "Auth": {
     "login": "Entrar",
@@ -92,7 +92,7 @@
   },
   "Nodes": {
     "title": "Rede Global de Nós",
-    "subtitle": "Monitorando infraestrutura descentralizada para SathyaChain.",
+    "subtitle": "Monitorando infraestrutura descentralizada para METRIX CHAIN�.",
     "activeNodes": "Nós Ativos",
     "latency": "Latência da Rede",
     "uptime": "Tempo de Atividade",
@@ -107,3 +107,4 @@
     "version": "Versão"
   }
 }
+

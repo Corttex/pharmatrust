@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React from 'react';
 import { 
@@ -135,8 +135,8 @@ export default function Home() {
             <div className="absolute -inset-4 bg-gradient-to-r from-primary/20 to-secondary/20 blur-3xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
             <div className="relative rounded-3xl border border-white/10 overflow-hidden shadow-2xl bg-slate-950 aspect-[4/3] group-hover:scale-[1.02] transition-transform duration-700">
                <img 
-                 src="/sathya_hero_lab.png" 
-                 alt="Sathya PharmaTrust Laboratory" 
+                 src="/METRIX CHAIN�_hero_lab.png" 
+                 alt="METRIX CHAIN� PharmaTrust Laboratory" 
                  className="w-full h-full object-cover transition-all duration-1000"
                />
                
@@ -195,7 +195,7 @@ export default function Home() {
             </div>
             <div className="glass-card p-10 border-white/5 hover:border-secondary/20 transition-all group overflow-hidden relative">
                <div className="absolute inset-0 -z-10 opacity-30">
-                 <img src="/sathya_production_line.png" className="w-full h-full object-cover" alt="" />
+                 <img src="/METRIX CHAIN�_production_line.png" className="w-full h-full object-cover" alt="" />
                </div>
                <div className="absolute inset-0 bg-black/60 -z-10"></div>
               <Network className="w-10 h-10 text-secondary mb-8" />
@@ -222,8 +222,8 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
             <div className="rounded-3xl border border-white/10 overflow-hidden shadow-2xl bg-slate-900 aspect-video group relative">
                <img 
-                 src="/sathya_dashboard_mockup.png" 
-                 alt="Sathya Command Center Dashboard" 
+                 src="/METRIX CHAIN�_dashboard_mockup.png" 
+                 alt="METRIX CHAIN� Command Center Dashboard" 
                  className="w-full h-full object-cover transition-all duration-1000"
                />
             </div>
@@ -281,7 +281,7 @@ export default function Home() {
               <div className="md:col-span-2 space-y-6">
                 <Logo className="py-2" />
                 <p className="text-sm text-muted-foreground font-medium max-w-sm leading-relaxed">
-                  Securing the pharmaceutical supply chain through decentralization and mathematical proof. Built by SathyaChain for a safer tomorrow.
+                  Securing the pharmaceutical supply chain through decentralization and mathematical proof. Built by METRIX CHAIN� for a safer tomorrow.
                 </p>
                 <div className="flex gap-4">
                   <button className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors">
@@ -318,7 +318,7 @@ export default function Home() {
            
            <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
               <p className="text-[9px] font-black uppercase tracking-[0.3em] text-muted-foreground">
-                © 2024 - 2026 Sathya PharmaTrust. Immutable Integrity. Powered by SathyaChain.
+                © 2024 - 2026 METRIX CHAIN� PharmaTrust. Immutable Integrity. Powered by METRIX CHAIN�.
               </p>
               <div className="flex gap-8 text-[9px] font-black uppercase tracking-[0.3em] text-muted-foreground">
                 <Link href="/privacy" className="hover:text-primary transition-colors">Privacy</Link>
@@ -331,3 +331,4 @@ export default function Home() {
     </div>
   );
 }
+

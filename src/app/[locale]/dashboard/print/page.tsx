@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { Printer, Upload, FileText, Move, Download, Shield } from 'lucide-react';
 
@@ -114,3 +114,4 @@ export default function PrintAutomationPage() {
     </div>
   );
 }
+

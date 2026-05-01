@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Shield, Lock, Eye, FileText, ChevronRight } from 'lucide-react';
 import { Link } from '@/i18n/routing';
 
@@ -29,7 +29,7 @@ export default function PrivacyPage() {
             Privacy <span className="text-primary">Policy</span>
           </h1>
           <p className="text-xl text-muted-foreground font-medium max-w-2xl leading-relaxed">
-            Your trust is our most valuable asset. Learn how Sathya PharmaTrust™ secures and respects your pharmaceutical data in the immutable ledger.
+            Your trust is our most valuable asset. Learn how METRIX CHAIN� PharmaTrust™ secures and respects your pharmaceutical data in the immutable ledger.
           </p>
           <div className="mt-8 flex items-center gap-4 text-xs font-bold text-muted-foreground uppercase tracking-widest">
             <span>Last Updated: April 30, 2026</span>
@@ -47,7 +47,7 @@ export default function PrivacyPage() {
             </h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                At Sathya PharmaTrust, we adhere to the principle of "Privacy by Design." We do not own your data; we provide the immutable infrastructure to verify it. Any pharmaceutical information processed through our nodes is encrypted at rest and in transit using AES-256-GCM standards.
+                At METRIX CHAIN� PharmaTrust, we adhere to the principle of "Privacy by Design." We do not own your data; we provide the immutable infrastructure to verify it. Any pharmaceutical information processed through our nodes is encrypted at rest and in transit using AES-256-GCM standards.
               </p>
               <p>
                 Our decentralized ledger ensures that no single entity—including ourselves—can modify or delete records without proper cryptographic authorization from the data owner.
@@ -79,7 +79,7 @@ export default function PrivacyPage() {
               3. Data Sharing & Disclosure
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              Sathya PharmaTrust does not sell, rent, or trade user data to third parties. Disclosure only occurs in the following extreme circumstances:
+              METRIX CHAIN� PharmaTrust does not sell, rent, or trade user data to third parties. Disclosure only occurs in the following extreme circumstances:
             </p>
             <ul className="space-y-4">
               {[
@@ -117,7 +117,7 @@ export default function PrivacyPage() {
         {/* Footer Link */}
         <div className="mt-32 pt-12 border-t border-white/5 text-center">
           <p className="text-[10px] font-black uppercase tracking-[0.4em] text-muted-foreground mb-8">
-            © 2024 - 2026 Sathya PharmaTrust. Immutable Integrity. Powered by SathyaChain.
+            © 2024 - 2026 METRIX CHAIN� PharmaTrust. Immutable Integrity. Powered by METRIX CHAIN�.
           </p>
           <div className="flex justify-center gap-8">
             <Link href="/terms" className="text-xs font-bold text-muted-foreground hover:text-primary transition-colors uppercase tracking-widest">Terms of Service</Link>
@@ -128,3 +128,4 @@ export default function PrivacyPage() {
     </div>
   );
 }
+

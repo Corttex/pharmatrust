@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { KPISection } from '@/components/dashboard/KPISection';
 import { ActivityMap } from '@/components/dashboard/ActivityMap';
 import { AlertsFeed } from '@/components/dashboard/AlertsFeed';
@@ -42,3 +42,4 @@ export default function DashboardPage() {
     </>
   );
 }
+

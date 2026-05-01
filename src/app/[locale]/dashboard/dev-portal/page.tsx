@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Terminal, Code2, Book, Layers, Cpu, Zap, Copy, ExternalLink, PlayCircle } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
@@ -18,7 +18,7 @@ export default function DevPortalPage() {
           <h1 className="text-3xl font-black font-space tracking-tighter uppercase">
             Developer <span className="text-primary">Portal</span>
           </h1>
-          <p className="text-muted-foreground mt-1 font-medium">Build decentralized pharmaceutical solutions on SathyaChain.</p>
+          <p className="text-muted-foreground mt-1 font-medium">Build decentralized pharmaceutical solutions on METRIX CHAIN�.</p>
         </div>
         <div className="flex gap-3">
           <button className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 border border-white/10 text-white text-xs font-black uppercase tracking-widest hover:bg-white/10 transition-all">
@@ -49,10 +49,10 @@ export default function DevPortalPage() {
               </div>
               <div className="space-y-1">
                 <p className="text-emerald-400"># Install the core protocol library</p>
-                <p className="text-white"><span className="text-primary">npm install</span> @sathya/chain-sdk</p>
+                <p className="text-white"><span className="text-primary">npm install</span> @METRIX CHAIN�/chain-sdk</p>
                 <br />
                 <p className="text-emerald-400"># Initialize the decentralized client</p>
-                <p className="text-white"><span className="text-primary">const</span> client = <span className="text-amber-400">await</span> Sathya.connect({'{'}</p>
+                <p className="text-white"><span className="text-primary">const</span> client = <span className="text-amber-400">await</span> METRIX CHAIN�.connect({'{'}</p>
                 <p className="text-white pl-4">network: <span className="text-emerald-400">'mainnet'</span>,</p>
                 <p className="text-white pl-4">apiKey: <span className="text-emerald-400">'YOUR_API_KEY'</span></p>
                 <p className="text-white">{'}'});</p>
@@ -117,3 +117,4 @@ export default function DevPortalPage() {
     </div>
   );
 }
+

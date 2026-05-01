@@ -1,4 +1,4 @@
-import { BarChart3, TrendingUp, ShieldCheck, Activity, Globe, Zap, AlertTriangle } from 'lucide-react';
+﻿import { BarChart3, TrendingUp, ShieldCheck, Activity, Globe, Zap, AlertTriangle } from 'lucide-react';
 
 export default function AnalyticsPage() {
   return (
@@ -143,3 +143,4 @@ export default function AnalyticsPage() {
     </>
   );
 }
+
