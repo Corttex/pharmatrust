@@ -24,7 +24,7 @@ export function Logo({ className, variant = 'full' }: LogoProps) {
   }
 
   const isDark = resolvedTheme === 'dark';
-  const logoSrc = isDark ? '/Logo/logo Branca.svg' : '/Logo/Logo Azul.svg';
+  const logoSrc = isDark ? '/Logo/logo_white.svg' : '/Logo/logo_blue.svg';
   const iconSrc = '/Logo/Icon.svg';
 
   return (

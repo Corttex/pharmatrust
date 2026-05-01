@@ -135,7 +135,7 @@ export default function Home() {
             <div className="absolute -inset-4 bg-gradient-to-r from-primary/20 to-secondary/20 blur-3xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
             <div className="relative rounded-3xl border border-white/10 overflow-hidden shadow-2xl bg-slate-950 aspect-[4/3] group-hover:scale-[1.02] transition-transform duration-700">
                <img 
-                 src="/METRIX CHAIN™_hero_lab.png" 
+                 src="/metrix_chain_hero_lab.png" 
                  alt="METRIX CHAIN™ PharmaTrust Laboratory" 
                  className="w-full h-full object-cover transition-all duration-1000"
                />
@@ -195,7 +195,7 @@ export default function Home() {
             </div>
             <div className="glass-card p-10 border-white/5 hover:border-secondary/20 transition-all group overflow-hidden relative">
                <div className="absolute inset-0 -z-10 opacity-30">
-                 <img src="/METRIX CHAIN™_production_line.png" className="w-full h-full object-cover" alt="" />
+                 <img src="/metrix_chain_production_line.png" className="w-full h-full object-cover" alt="" />
                </div>
                <div className="absolute inset-0 bg-black/60 -z-10"></div>
               <Network className="w-10 h-10 text-secondary mb-8" />
@@ -222,7 +222,7 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
             <div className="rounded-3xl border border-white/10 overflow-hidden shadow-2xl bg-slate-900 aspect-video group relative">
                <img 
-                 src="/METRIX CHAIN™_dashboard_mockup.png" 
+                 src="/metrix_chain_dashboard_mockup.png" 
                  alt="METRIX CHAIN™ Command Center Dashboard" 
                  className="w-full h-full object-cover transition-all duration-1000"
                />
