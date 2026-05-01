@@ -1,9 +1,9 @@
+import { NextConfig } from 'next';
 import createNextIntlPlugin from 'next-intl/plugin';
  
 const withNextIntl = createNextIntlPlugin();
  
-/** @type {import('next').NextConfig} */
-const nextConfig = {
+const nextConfig: NextConfig = {
     output: 'standalone',
     poweredByHeader: false,
     reactStrictMode: true,

@@ -2,6 +2,8 @@ import React from 'react';
 import { Network, Server, Activity, Shield, Globe, Cpu } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
+
+export default function NodesPage() {
   const nodeStats = [
     { label: 'Active Nodes', value: '1,284', icon: Server, color: 'text-primary' },
     { label: 'Network Latency', value: '14ms', icon: Cpu, color: 'text-emerald-400' },
