@@ -34,6 +34,9 @@ export default async function LocaleLayout({
 
   return (
     <html lang={locale} className="h-full antialiased" suppressHydrationWarning>
+      <head>
+        <link rel="icon" href="/Logo/Icon.svg" type="image/svg+xml" />
+      </head>
       <body className={`${inter.variable} ${spaceGrotesk.variable} ${manrope.variable} font-manrope min-h-full flex flex-col bg-background text-foreground transition-all duration-500`}>
         <ThemeProvider
           attribute="class"

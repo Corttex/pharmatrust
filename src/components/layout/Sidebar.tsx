@@ -22,6 +22,7 @@ import {
 import { Link, usePathname } from '@/i18n/routing';
 import { cn } from '@/lib/utils';
 import { useTranslations } from 'next-intl';
+import { Logo } from '../ui/Logo';
 
 export function Sidebar() {
   const pathname = usePathname();
@@ -50,18 +51,10 @@ export function Sidebar() {
   return (
     <aside className="w-72 h-screen flex flex-col bg-background/50 backdrop-blur-lg border-r border-white/5 transition-all z-40">
       {/* Brand Section */}
-      <div className="p-8 h-24 flex items-center gap-3 border-b border-white/5">
-        <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center shadow-premium group-hover:scale-110 transition-transform">
-          <ShieldCheck className="text-white w-6 h-6" />
-        </div>
-        <div className="flex flex-col">
-          <span className="text-xl font-black tracking-tighter text-white uppercase leading-none">
-            Sathya
-          </span>
-          <span className="text-[10px] font-black tracking-[0.3em] text-primary uppercase mt-1">
-            PharmaTrust
-          </span>
-        </div>
+      <div className="p-8 h-24 flex items-center border-b border-white/5">
+        <Link href="/">
+          <Logo />
+        </Link>
       </div>
 
       <nav className="flex-1 overflow-y-auto py-6 px-4 space-y-8 custom-scrollbar">

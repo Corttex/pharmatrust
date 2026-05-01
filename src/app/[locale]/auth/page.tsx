@@ -1,4 +1,4 @@
-import { ShieldCheck } from 'lucide-react';
+import { Logo } from '@/components/ui/Logo';
 import { Link } from '@/i18n/routing';
 import LoginForm from '@/components/auth/LoginForm';
 
@@ -12,8 +12,8 @@ export default function LoginPage() {
       </div>
 
       <div className="relative z-10 sm:mx-auto sm:w-full sm:max-w-md text-center">
-        <div className="inline-flex items-center justify-center w-20 h-20 bg-primary rounded-3xl shadow-premium mb-8 group transition-transform hover:scale-105">
-          <ShieldCheck className="text-primary-foreground w-12 h-12" />
+        <div className="flex justify-center mb-8">
+          <Logo variant="icon" className="h-20" />
         </div>
         <h2 className="text-4xl font-black font-space text-foreground tracking-tighter">
           Sathya <span className="text-primary">PharmaTrust</span>

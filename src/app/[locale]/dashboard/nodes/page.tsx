@@ -2,13 +2,16 @@ import React from 'react';
 import { Network, Server, Activity, Shield, Globe, Cpu } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
+import { useTranslations } from 'next-intl';
 
 export default function NodesPage() {
+  const t = useTranslations('Nodes');
+
   const nodeStats = [
-    { label: 'Active Nodes', value: '1,284', icon: Server, color: 'text-primary' },
-    { label: 'Network Latency', value: '14ms', icon: Cpu, color: 'text-emerald-400' },
-    { label: 'Uptime', value: '99.99%', icon: Globe, color: 'text-blue-400' },
-    { label: 'Security Level', value: 'EAL6+', icon: Shield, color: 'text-purple-400' },
+    { label: t('activeNodes'), value: '1,284', icon: Server, color: 'text-primary' },
+    { label: t('latency'), value: '14ms', icon: Cpu, color: 'text-emerald-400' },
+    { label: t('uptime'), value: '99.99%', icon: Globe, color: 'text-blue-400' },
+    { label: t('securityLevel'), value: 'EAL6+', icon: Shield, color: 'text-purple-400' },
   ];
 
   const nodes = [
@@ -25,14 +28,14 @@ export default function NodesPage() {
       <header className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         <div>
           <h1 className="text-3xl font-black font-space tracking-tighter uppercase">
-            Global <span className="text-primary">Node Network</span>
+            {t('title').split(' ').slice(0, -2).join(' ')} <span className="text-primary">{t('title').split(' ').slice(-2).join(' ')}</span>
           </h1>
-          <p className="text-muted-foreground mt-1 font-medium">Monitoring decentralized infrastructure for SathyaChain.</p>
+          <p className="text-muted-foreground mt-1 font-medium">{t('subtitle')}</p>
         </div>
         <div className="flex items-center gap-3">
           <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-primary/10 border border-primary/20 text-primary text-sm font-bold">
             <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            Mainnet Beta Active
+            {t('betaActive')}
           </div>
         </div>
       </header>
@@ -55,18 +58,18 @@ export default function NodesPage() {
       {/* Node List */}
       <Card className="bg-white/[0.02] border-white/5 overflow-hidden">
         <div className="p-6 border-b border-white/5 flex justify-between items-center">
-          <h2 className="text-sm font-black uppercase tracking-widest">Live Node Registry</h2>
-          <button className="text-xs font-bold text-primary hover:underline">View Global Map</button>
+          <h2 className="text-sm font-black uppercase tracking-widest">{t('registryTitle')}</h2>
+          <button className="text-xs font-bold text-primary hover:underline">{t('viewMap')}</button>
         </div>
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse">
             <thead>
               <tr className="bg-white/[0.01]">
-                <th className="p-4 text-[10px] font-black text-muted-foreground uppercase tracking-widest">Node ID</th>
-                <th className="p-4 text-[10px] font-black text-muted-foreground uppercase tracking-widest">Location</th>
-                <th className="p-4 text-[10px] font-black text-muted-foreground uppercase tracking-widest">Status</th>
-                <th className="p-4 text-[10px] font-black text-muted-foreground uppercase tracking-widest">CPU Load</th>
-                <th className="p-4 text-[10px] font-black text-muted-foreground uppercase tracking-widest">Version</th>
+                <th className="p-4 text-[10px] font-black text-muted-foreground uppercase tracking-widest">{t('nodeId')}</th>
+                <th className="p-4 text-[10px] font-black text-muted-foreground uppercase tracking-widest">{t('location')}</th>
+                <th className="p-4 text-[10px] font-black text-muted-foreground uppercase tracking-widest">{t('status')}</th>
+                <th className="p-4 text-[10px] font-black text-muted-foreground uppercase tracking-widest">{t('cpuLoad')}</th>
+                <th className="p-4 text-[10px] font-black text-muted-foreground uppercase tracking-widest">{t('version')}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-white/5">

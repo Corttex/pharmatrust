@@ -17,50 +17,75 @@ import {
   Terminal,
   FileText
 } from 'lucide-react';
-import { Link } from '@/i18n/routing';
+import { Link, usePathname } from '@/i18n/routing';
+import { useTranslations, useLocale } from 'next-intl';
+import { Logo } from '@/components/ui/Logo';
+import { cn } from '@/lib/utils';
 
 export default function Home() {
+  const t = useTranslations('Index');
+  const locale = useLocale();
+  const pathname = usePathname();
+
+  const languages = [
+    { name: 'English', code: 'en', flag: 'US' },
+    { name: 'Português', code: 'pt', flag: 'BR' },
+    { name: 'Español', code: 'es', flag: 'ES' },
+    { name: 'Русский', code: 'ru', flag: 'RU' },
+    { name: 'Italiano', code: 'it', flag: 'IT' },
+    { name: 'Français', code: 'fr', flag: 'FR' },
+  ];
+
+  const currentLang = languages.find(l => l.code === locale) || languages[0];
+
   return (
     <div className="min-h-screen bg-background text-foreground font-manrope selection:bg-primary/30 overflow-x-hidden">
       {/* Navigation */}
       <nav className="fixed top-0 w-full z-50 bg-background/50 backdrop-blur-xl border-b border-white/5 px-6 md:px-12 py-4">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
-          <div className="flex items-center gap-3 group cursor-pointer">
-            <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center shadow-premium group-hover:scale-110 transition-transform">
-              <ShieldCheck className="text-primary-foreground w-6 h-6" />
-            </div>
-            <span className="text-2xl font-black font-space tracking-tighter uppercase">Sathya <span className="text-primary">PharmaTrust</span></span>
-          </div>
+          <Link href="/">
+            <Logo className="py-2" />
+          </Link>
 
           <div className="hidden lg:flex items-center gap-10">
             <div className="flex gap-8 text-[10px] font-black uppercase tracking-[0.2em] text-muted-foreground">
-              <Link href="/dashboard" className="hover:text-primary transition-colors">Command Center</Link>
-              <a href="#protocol" className="hover:text-primary transition-colors">Protocol</a>
-              <a href="#security" className="hover:text-primary transition-colors">Security</a>
-              <a href="#stats" className="hover:text-primary transition-colors">Network Stats</a>
+              <Link href="/dashboard" className="hover:text-primary transition-colors">{t('commandCenter')}</Link>
+              <a href="#protocol" className="hover:text-primary transition-colors">{t('protocol')}</a>
+              <a href="#security" className="hover:text-primary transition-colors">{t('security')}</a>
+              <a href="#stats" className="hover:text-primary transition-colors">{t('networkStats')}</a>
             </div>
             
             <div className="h-4 w-px bg-white/10 mx-2"></div>
             
             {/* Language Switcher */}
             <div className="flex items-center gap-4">
-              <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 group cursor-pointer hover:border-primary/30 transition-all">
+              <div className="relative flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 group cursor-pointer hover:border-primary/30 transition-all">
                 <Languages className="w-3.5 h-3.5 text-primary" />
-                <span className="text-[10px] font-black uppercase tracking-widest">US (EN)</span>
+                <span className="text-[10px] font-black uppercase tracking-widest">{currentLang.flag} ({currentLang.code.toUpperCase()})</span>
                 <ChevronDown className="w-3 h-3 text-muted-foreground" />
                 
-                {/* Dropdown Placeholder */}
-                <div className="absolute top-full mt-2 right-0 w-48 bg-background/95 backdrop-blur-2xl border border-white/5 rounded-2xl p-2 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition-all shadow-2xl z-[60]">
-                   {['US (EN)', 'PT (BR)', 'ES (ES)', 'RU (RU)', 'IT (IT)', 'FR (FR)'].map((lang) => (
-                     <button key={lang} className="w-full text-left px-4 py-2 hover:bg-primary/10 rounded-xl text-[10px] font-black uppercase tracking-widest transition-colors">
-                       {lang}
-                     </button>
-                   ))}
+                {/* Dropdown Menu */}
+                <div className="absolute top-full right-0 pt-2 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition-all z-[60]">
+                   <div className="w-48 bg-background/95 backdrop-blur-2xl border border-white/5 rounded-2xl p-2 shadow-2xl">
+                     {languages.map((lang) => (
+                       <Link 
+                         key={lang.code} 
+                         href={pathname as any} 
+                         locale={lang.code as any}
+                         className={cn(
+                           "w-full block text-left px-4 py-2 rounded-xl text-[10px] font-black uppercase tracking-widest transition-colors",
+                           locale === lang.code ? "bg-primary/20 text-primary" : "hover:bg-primary/10"
+                         )}
+                       >
+                         {lang.name}
+                       </Link>
+                     ))}
+                   </div>
                 </div>
               </div>
 
               <Link href="/auth" className="btn-primary py-2.5 px-6 rounded-full text-[10px] font-black uppercase tracking-widest flex items-center gap-2 group">
-                Access Node
+                {t('accessNode')}
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -82,24 +107,24 @@ export default function Home() {
           <div className="relative z-10">
             <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary mb-8 animate-fade-in">
               <Zap className="w-4 h-4" />
-              <span className="text-[10px] font-black uppercase tracking-[0.2em]">Next-Gen Immutable Infrastructure</span>
+              <span className="text-[10px] font-black uppercase tracking-[0.2em]">{t('immutableInfra')}</span>
             </div>
             <h1 className="text-6xl md:text-8xl font-black font-space leading-[0.9] tracking-tighter mb-8">
-              Securing <br />
-              <span className="text-primary">Medicine</span> <br />
-              Globally.
+              {t('heroTitle1')} <br />
+              <span className="text-primary">{t('heroTitle2')}</span> <br />
+              {t('heroTitle3')}
             </h1>
             <p className="text-xl text-muted-foreground font-medium max-w-xl leading-relaxed mb-12">
-              Sathya PharmaTrust™ uses advanced cryptography and decentralized ledger technology to eliminate counterfeit drugs from the global supply chain. 
-              <span className="text-foreground block mt-4 font-bold uppercase text-xs tracking-widest">Immutable. Transparent. Verified.</span>
+              {t('heroDesc')}
+              <span className="text-foreground block mt-4 font-bold uppercase text-xs tracking-widest">{t('heroBadge')}</span>
             </p>
             <div className="flex flex-col sm:flex-row gap-6">
               <Link href="/auth" className="btn-primary py-5 px-10 rounded-2xl text-xs font-black uppercase tracking-[0.2em] flex items-center justify-center gap-3 shadow-2xl shadow-primary/20">
-                Deploy Node
+                {t('deployNode')}
                 <Zap className="w-4 h-4 fill-current" />
               </Link>
               <Link href="/scanner" className="btn-secondary py-5 px-10 rounded-2xl text-xs font-black uppercase tracking-[0.2em] flex items-center justify-center gap-3 border border-white/5 bg-white/5 hover:bg-white/10 backdrop-blur-md">
-                Verify Product
+                {t('verifyProduct')}
                 <ShieldCheck className="w-4 h-4" />
               </Link>
             </div>
@@ -133,10 +158,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-12">
             {[
-              { label: 'Total Authenticated', value: '1.2B+', sub: 'Global Units' },
-              { label: 'Active Nodes', value: '4,821', sub: 'Validator Network' },
-              { label: 'Trust Score', value: '100%', sub: 'Immutable Proof' },
-              { label: 'Security Layer', value: 'AES-256', sub: 'Quantum Hardened' }
+              { label: t('stats.authenticated'), value: '1.2B+', sub: t('stats.authenticatedUnits') },
+              { label: t('stats.activeNodes'), value: '4,821', sub: t('stats.validatorNetwork') },
+              { label: t('stats.trustScore'), value: '100%', sub: t('stats.immutableProof') },
+              { label: t('stats.securityLayer'), value: 'AES-256', sub: t('stats.quantumHardened') }
             ].map((stat, i) => (
               <div key={i} className="text-center group">
                 <p className="text-[10px] font-black text-muted-foreground uppercase tracking-[0.3em] mb-4 group-hover:text-primary transition-colors">{stat.label}</p>
@@ -152,18 +177,18 @@ export default function Home() {
       <section id="protocol" className="py-32 px-6 md:px-12">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-24">
-            <h2 className="text-4xl md:text-5xl font-black font-space tracking-tighter mb-6 text-white">Industrial <span className="text-primary">Ecosystem</span> Integration</h2>
+            <h2 className="text-4xl md:text-5xl font-black font-space tracking-tighter mb-6 text-white">{t('ecosystemTitle')}</h2>
             <p className="text-muted-foreground font-medium max-w-2xl mx-auto">
-              Sathya PharmaTrust connects directly to your manufacturing floor, providing real-time serialization and automated cryptographic proof for every unit produced.
+              {t('ecosystemDesc')}
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
             <div className="glass-card p-10 border-white/5 hover:border-primary/20 transition-all group relative overflow-hidden">
               <Terminal className="w-10 h-10 text-primary mb-8" />
-              <h3 className="text-xl font-black font-space mb-4 text-white">Direct RIP Automation</h3>
+              <h3 className="text-xl font-black font-space mb-4 text-white">{t('automationTitle')}</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Connect directly to industrial printers (ZPL/EPL) to generate dynamic QR codes with embedded cryptographic hashes instantly.
+                {t('automationDesc')}
               </p>
             </div>
             <div className="glass-card p-10 border-white/5 hover:border-secondary/20 transition-all group overflow-hidden relative">
@@ -172,16 +197,16 @@ export default function Home() {
                </div>
                <div className="absolute inset-0 bg-black/60 -z-10"></div>
               <Network className="w-10 h-10 text-secondary mb-8" />
-              <h3 className="text-xl font-black font-space mb-4 text-white">Decentralized Custody</h3>
+              <h3 className="text-xl font-black font-space mb-4 text-white">{t('custodyTitle')}</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Every hand-off in the supply chain is recorded as a new block, creating a transparent and unalterable custody chain.
+                {t('custodyDesc')}
               </p>
             </div>
             <div className="glass-card p-10 border-white/5 hover:border-primary/20 transition-all group relative">
               <BarChart3 className="w-10 h-10 text-primary mb-8" />
-              <h3 className="text-xl font-black font-space mb-4 text-white">Real-time Analytics</h3>
+              <h3 className="text-xl font-black font-space mb-4 text-white">{t('analyticsTitle')}</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Monitor global distribution, detect diversion patterns, and identify counterfeit attempts through our predictive AI dashboard.
+                {t('analyticsDesc')}
               </p>
             </div>
           </div>
@@ -202,17 +227,17 @@ export default function Home() {
             </div>
             <div className="space-y-12">
               <div>
-                <h2 className="text-4xl font-black font-space tracking-tighter mb-6 text-white">Quantum-Hardened <br />Security Architecture</h2>
+                <h2 className="text-4xl font-black font-space tracking-tighter mb-6 text-white">{t('securityTitle')}</h2>
                 <p className="text-muted-foreground font-medium leading-relaxed">
-                  Our protocol is built on the most secure cryptographic standards available, ensuring that your pharmaceutical data remains private and immutable for decades.
+                  {t('securityDesc')}
                 </p>
               </div>
 
               <div className="space-y-8">
                 {[
-                  { icon: ShieldCheck, title: 'Zero-Knowledge Proofs', desc: 'Verify product authenticity without exposing sensitive batch data.' },
-                  { icon: Database, title: 'Immutable Ledger', desc: 'Built on SathyaChain, records cannot be altered or deleted after sync.' },
-                  { icon: Cpu, title: 'API Integration', desc: 'Easy-to-use SDKs for existing ERP and Warehouse Management Systems.' }
+                  { icon: ShieldCheck, title: t('zkProofs'), desc: t('zkProofsDesc') },
+                  { icon: Database, title: t('immutableLedger'), desc: t('immutableLedgerDesc') },
+                  { icon: Cpu, title: t('apiIntegration'), desc: t('apiIntegrationDesc') }
                 ].map((feature, i) => (
                   <div key={i} className="flex gap-6 group">
                     <div className="w-12 h-12 rounded-2xl bg-primary/10 border border-white/5 flex items-center justify-center shrink-0 group-hover:bg-primary transition-all">
@@ -235,8 +260,8 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent -z-10"></div>
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-16">
            <div className="space-y-2 text-center md:text-left">
-             <p className="text-[10px] font-black uppercase tracking-[0.4em] text-primary">Strategic Alliance</p>
-             <h3 className="text-xl font-bold font-space text-white/40">Certified Global Partners</h3>
+             <p className="text-[10px] font-black uppercase tracking-[0.4em] text-primary">{t('strategicAlliance')}</p>
+             <h3 className="text-xl font-bold font-space text-white/40">{t('certifiedPartners')}</h3>
            </div>
            <div className="flex flex-wrap justify-center gap-20 items-center opacity-80 hover:opacity-100 transition-all duration-1000">
              <div className="text-3xl font-black italic tracking-tighter text-white" style={{ fontFamily: 'ui-monospace, monospace' }}>BIO-GENETICS</div>
@@ -252,12 +277,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
            <div className="grid grid-cols-1 md:grid-cols-4 gap-20 mb-20">
               <div className="md:col-span-2 space-y-6">
-                <div className="flex items-center gap-3">
-                  <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-                    <ShieldCheck className="text-primary-foreground w-5 h-5" />
-                  </div>
-                  <span className="text-lg font-black font-space tracking-tighter">Sathya <span className="text-primary">PharmaTrust</span></span>
-                </div>
+                <Logo className="py-2" />
                 <p className="text-sm text-muted-foreground font-medium max-w-sm leading-relaxed">
                   Securing the pharmaceutical supply chain through decentralization and mathematical proof. Built by SathyaChain for a safer tomorrow.
                 </p>

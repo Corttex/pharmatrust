@@ -1,6 +1,3 @@
-// This is your Prisma schema file,
-// learn more about it in the docs: https://pris.ly/d/prisma-schema
-
 generator client {
   provider = "prisma-client-js"
 }
@@ -10,16 +7,31 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
+model Laboratory {
+  id            String    @id @default(uuid())
+  name          String
+  licenseNumber String    @unique
+  country       String
+  isVerified    Boolean   @default(false)
+  batches       Batch[]
+  users         User[]
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
 model User {
   id            String    @id @default(uuid())
   email         String    @unique
   name          String?
   passwordHash  String
-  role          String    @default("USER")
+  role          String    @default("USER") // ADMIN, MANAGER, AUDITOR, LAB_OPERATOR
+  laboratoryId  String?
+  laboratory    Laboratory? @relation(fields: [laboratoryId], references: [id])
   createdAt     DateTime  @default(now())
   updatedAt     DateTime  @updatedAt
   sessions      Session[]
   auditLogs     AuditLog[]
+  proposals     GovernanceProposal[]
 }
 
 model Session {
@@ -35,6 +47,8 @@ model Batch {
   id            String    @id @default(uuid())
   batchId       String    @unique // Readable ID like BATCH-2024-X
   productName   String
+  laboratoryId  String
+  laboratory    Laboratory @relation(fields: [laboratoryId], references: [id])
   manufacturingDate DateTime
   expiryDate    DateTime
   status        String    @default("DRAFT") // DRAFT, PRINTED, SEALED, RECALLED
@@ -53,8 +67,49 @@ model Unit {
   status        String    @default("MANUFACTURED") // MANUFACTURED, IN_TRANSIT, DELIVERED, AUTHENTICATED, FLAGGED
   currentLocation String?
   digitalTwinHash String? @unique
+  securityEvents SecurityEvent[]
   createdAt     DateTime  @default(now())
   updatedAt     DateTime  @updatedAt
+}
+
+model Node {
+  id            String    @id @default(uuid())
+  name          String
+  type          String    @default("VALIDATOR") // VALIDATOR, OBSERVER, ARCHIVAL
+  status        String    @default("OFFLINE") // ONLINE, OFFLINE, SYNCING, MAINTENANCE
+  ipAddress     String?
+  location      String?   // e.g., "Zurich, CH"
+  version       String?   // Node software version
+  uptime        Float     @default(0)
+  lastSeen      DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model GovernanceProposal {
+  id            String    @id @default(uuid())
+  title         String
+  description   String
+  proposerId    String
+  proposer      User      @relation(fields: [proposerId], references: [id])
+  status        String    @default("ACTIVE") // ACTIVE, PASSED, REJECTED, EXPIRED
+  votesFor      Int       @default(0)
+  votesAgainst  Int       @default(0)
+  expiryDate    DateTime
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model SecurityEvent {
+  id            String    @id @default(uuid())
+  unitId        String?
+  unit          Unit?     @relation(fields: [unitId], references: [id])
+  type          String    @default("ALERT") // ALERT, BREACH, TAMPER_EVIDENCE, AUTH_FAILURE
+  severity      String    @default("LOW") // LOW, MEDIUM, HIGH, CRITICAL
+  description   String
+  location      String?
+  metadata      Json?
+  timestamp     DateTime  @default(now())
 }
 
 model AuditLog {
