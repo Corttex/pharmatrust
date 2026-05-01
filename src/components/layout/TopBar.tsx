@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React from 'react';
 import { Search, Bell, User, Command, Globe } from 'lucide-react';

@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
@@ -31,7 +31,7 @@ export function Logo({ className, variant = 'full' }: LogoProps) {
     <Link href="/" className={cn("block transition-all", className)}>
       <img 
         src={variant === 'full' ? logoSrc : iconSrc} 
-        alt="METRIX CHAIN� PharmaTrust" 
+        alt="METRIX CHAIN™ PharmaTrust" 
         className={cn(
           "w-auto transition-all duration-300",
           variant === 'full' ? "h-10" : "h-12"

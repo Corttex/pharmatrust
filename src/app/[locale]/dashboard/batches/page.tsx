@@ -1,4 +1,4 @@
-﻿import { BatchTable } from '@/components/dashboard/BatchTable';
+import { BatchTable } from '@/components/dashboard/BatchTable';
 import { PlusCircle, Download, Filter, Search, Package } from 'lucide-react';
 
 export default function BatchesPage() {

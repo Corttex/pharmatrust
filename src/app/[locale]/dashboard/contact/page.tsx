@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { MessageSquare, Mail, Phone, MapPin, Send, HelpCircle, ShieldCheck } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
@@ -83,8 +83,8 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <p className="text-sm font-bold font-space uppercase">Electronic Mail</p>
-                  <p className="text-xs text-muted-foreground mt-1">support@METRIX CHAIN�.com</p>
-                  <p className="text-xs text-muted-foreground">partners@METRIX CHAIN�.com</p>
+                  <p className="text-xs text-muted-foreground mt-1">support@METRIX CHAIN™.com</p>
+                  <p className="text-xs text-muted-foreground">partners@METRIX CHAIN™.com</p>
                 </div>
               </div>
             </div>
@@ -98,7 +98,7 @@ export default function ContactPage() {
             <p className="text-xs text-emerald-400/80 font-bold leading-relaxed">Industrial partners with Diamond SLA have access to 24/7 dedicated line for critical network outages.</p>
             <div className="flex items-center gap-2 pt-2">
               <Phone className="w-4 h-4 text-emerald-400" />
-              <span className="text-sm font-black font-space text-emerald-400">+49 (0) 800 METRIX CHAIN�</span>
+              <span className="text-sm font-black font-space text-emerald-400">+49 (0) 800 METRIX CHAIN™</span>
             </div>
           </Card>
 

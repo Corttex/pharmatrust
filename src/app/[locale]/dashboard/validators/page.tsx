@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { UserCheck, ShieldCheck, Zap, Coins, Award, Fingerprint } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
@@ -12,7 +12,7 @@ export default function ValidatorsPage() {
   ];
 
   const validators = [
-    { name: 'METRIX CHAIN� Labs Genesis', stake: '5.2M TST', commission: '5%', performance: '100%', status: 'Active', identity: 'Verified' },
+    { name: 'METRIX CHAIN™ Labs Genesis', stake: '5.2M TST', commission: '5%', performance: '100%', status: 'Active', identity: 'Verified' },
     { name: 'BioGenetics Foundation', stake: '4.8M TST', commission: '8%', performance: '99.9%', status: 'Active', identity: 'Verified' },
     { name: 'PharmaGlobal Trust', stake: '3.1M TST', commission: '10%', performance: '98.2%', status: 'Active', identity: 'Verified' },
     { name: 'MedChain Alliance', stake: '2.9M TST', commission: '5%', performance: '99.5%', status: 'Active', identity: 'Verified' },

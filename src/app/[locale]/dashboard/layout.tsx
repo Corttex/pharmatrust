@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { Sidebar } from '@/components/layout/Sidebar';
 import { TopBar } from '@/components/layout/TopBar';
 
@@ -30,9 +30,9 @@ export default function DashboardLayout({
             <footer className="mt-20 border-t border-white/5 bg-white/5 rounded-3xl backdrop-blur-md">
               <div className="px-8 py-8 flex flex-col md:flex-row justify-between items-center w-full gap-4">
                 <div>
-                  <span className="font-bold text-primary">METRIX CHAIN� PharmaTrust</span>
+                  <span className="font-bold text-primary">METRIX CHAIN™ PharmaTrust</span>
                   <p className="text-[10px] text-muted-foreground mt-1">
-                    © 2024 - 2026 METRIX CHAIN� PharmaTrust. All rights reserved. Secured by METRIX CHAIN�.
+                    © 2024 - 2026 METRIX CHAIN™ PharmaTrust. All rights reserved. Secured by METRIX CHAIN™.
                   </p>
                 </div>
                 <div className="flex gap-6 text-[10px] font-semibold text-muted-foreground uppercase tracking-widest">

@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { Globe, FileText, Vote, Users, MessageSquare, Clock } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
@@ -40,7 +40,7 @@ export default function GovernancePage() {
       <header className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         <div>
           <h1 className="text-3xl font-black font-space tracking-tighter uppercase">
-            METRIX CHAIN� <span className="text-primary">Governance</span>
+            METRIX CHAIN™ <span className="text-primary">Governance</span>
           </h1>
           <p className="text-muted-foreground mt-1 font-medium">Decentralized decision making for the global pharmaceutical ecosystem.</p>
         </div>

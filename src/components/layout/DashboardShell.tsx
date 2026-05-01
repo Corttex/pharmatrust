@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React from 'react';
 import { Sidebar } from './Sidebar';
@@ -26,9 +26,9 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
       <footer className="lg:ml-64 border-t border-border bg-muted/30 relative z-10">
         <div className="px-8 py-8 flex flex-col md:flex-row justify-between items-center w-full gap-4">
           <div>
-            <span className="font-bold text-primary">METRIX CHAIN� PharmaTrust</span>
+            <span className="font-bold text-primary">METRIX CHAIN™ PharmaTrust</span>
             <p className="text-[10px] text-muted-foreground mt-1">
-              © 2024 - 2026 METRIX CHAIN� PharmaTrust. Immutable Integrity. Powered by METRIX CHAIN�.
+              © 2024 - 2026 METRIX CHAIN™ PharmaTrust. Immutable Integrity. Powered by METRIX CHAIN™.
             </p>
           </div>
           <div className="flex gap-6 text-[10px] font-semibold text-muted-foreground uppercase tracking-widest">

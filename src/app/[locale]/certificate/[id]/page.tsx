@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { ShieldCheck, Calendar, MapPin, Package, Download, Share2, CheckCircle2, History, Info } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
@@ -51,7 +51,7 @@ export default function CertificatePage({ params }: { params: { id: string } }) 
                     </div>
                     <div className="space-y-1">
                       <p className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest">Manufacturer</p>
-                      <p className="text-lg font-black text-foreground">METRIX CHAIN� PharmaTrust Global</p>
+                      <p className="text-lg font-black text-foreground">METRIX CHAIN™ PharmaTrust Global</p>
                     </div>
                     <div className="space-y-1">
                       <p className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest">Manufacturing Date</p>
@@ -119,7 +119,7 @@ export default function CertificatePage({ params }: { params: { id: string } }) 
                     Security Notice
                   </h3>
                   <p className="text-[11px] font-medium text-muted-foreground leading-relaxed">
-                    This certificate is a unique digital twin anchored to the METRIX CHAIN� PharmaTrust blockchain. Any discrepancy in the physical packaging or serial number should be reported immediately to the regulatory authorities.
+                    This certificate is a unique digital twin anchored to the METRIX CHAIN™ PharmaTrust blockchain. Any discrepancy in the physical packaging or serial number should be reported immediately to the regulatory authorities.
                   </p>
                 </div>
               </div>
@@ -141,8 +141,8 @@ export default function CertificatePage({ params }: { params: { id: string } }) 
 
         {/* Global Footer */}
         <div className="mt-12 text-center opacity-40">
-          <p className="text-[10px] font-black uppercase tracking-[0.4em] text-muted-foreground">METRIX CHAIN� Immutable Ledger v4.0.0</p>
-          <p className="text-[8px] text-muted-foreground mt-2">© 2024 - 2026 METRIX CHAIN� PharmaTrust. All rights reserved.</p>
+          <p className="text-[10px] font-black uppercase tracking-[0.4em] text-muted-foreground">METRIX CHAIN™ Immutable Ledger v4.0.0</p>
+          <p className="text-[8px] text-muted-foreground mt-2">© 2024 - 2026 METRIX CHAIN™ PharmaTrust. All rights reserved.</p>
         </div>
       </div>
     </div>

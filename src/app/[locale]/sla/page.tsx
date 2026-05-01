@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { Activity, Zap, Server, ShieldCheck, ChevronRight, Clock } from 'lucide-react';
 import { Link } from '@/i18n/routing';
 
@@ -29,7 +29,7 @@ export default function SLAPage() {
             Service Level <span className="text-primary">Agreement</span>
           </h1>
           <p className="text-xl text-muted-foreground font-medium max-w-2xl leading-relaxed">
-            METRIX CHAIN� PharmaTrust™ guarantees mission-critical uptime and cryptographic reliability for global pharmaceutical supply chains.
+            METRIX CHAIN™ PharmaTrust™ guarantees mission-critical uptime and cryptographic reliability for global pharmaceutical supply chains.
           </p>
           <div className="mt-8 flex items-center gap-4 text-xs font-bold text-muted-foreground uppercase tracking-widest">
             <span>Effective: 2024 - 2026 Operations</span>
@@ -63,7 +63,7 @@ export default function SLAPage() {
             </h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                The METRIX CHAIN� Decentralized Ledger is architected for zero-downtime operations. We guarantee that the network will be accessible 99.99% of the time, excluding scheduled maintenance windows which are announced 72 hours in advance.
+                The METRIX CHAIN™ Decentralized Ledger is architected for zero-downtime operations. We guarantee that the network will be accessible 99.99% of the time, excluding scheduled maintenance windows which are announced 72 hours in advance.
               </p>
               <p>
                 Our "High-Availability Node Cluster" ensures that even if a regional data center fails, the ledger remains operational through peer-to-peer synchronization across global validators.
@@ -124,7 +124,7 @@ export default function SLAPage() {
         {/* Footer Link */}
         <div className="mt-32 pt-12 border-t border-white/5 text-center">
           <p className="text-[10px] font-black uppercase tracking-[0.4em] text-muted-foreground mb-8">
-            © 2024 - 2026 METRIX CHAIN� PharmaTrust. Immutable Integrity. Powered by METRIX CHAIN�.
+            © 2024 - 2026 METRIX CHAIN™ PharmaTrust. Immutable Integrity. Powered by METRIX CHAIN™.
           </p>
           <div className="flex justify-center gap-8">
             <Link href="/privacy" className="text-xs font-bold text-muted-foreground hover:text-primary transition-colors uppercase tracking-widest">Privacy Policy</Link>

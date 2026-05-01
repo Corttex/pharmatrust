@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { ShieldCheck, CheckCircle2, Package, Calendar, MapPin, AlertCircle } from 'lucide-react';
 

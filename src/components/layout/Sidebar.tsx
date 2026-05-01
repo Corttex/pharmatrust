@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { ComponentProps } from 'react';
 import { 
@@ -167,7 +167,7 @@ export function Sidebar() {
           <span className="text-sm font-bold tracking-tight">{t('logout')}</span>
         </button>
         <div className="mt-4 text-center">
-          <p className="text-[9px] font-black text-muted-foreground uppercase tracking-[0.2em]">© 2024 - 2026 METRIX CHAIN� PharmaTrust</p>
+          <p className="text-[9px] font-black text-muted-foreground uppercase tracking-[0.2em]">© 2024 - 2026 METRIX CHAIN™ PharmaTrust</p>
         </div>
       </div>
     </aside>

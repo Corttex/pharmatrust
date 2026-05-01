@@ -1,6 +1,6 @@
-﻿{
+{
   "Index": {
-    "title": "METRIX CHAIN� PharmaTrust",
+    "title": "METRIX CHAIN™ PharmaTrust",
     "subtitle": "Infrastructure Universelle d'Authentification Pharmaceutique",
     "description": "Protéger des vies grâce à une traçabilité immuable sur Blockchain.",
     "commandCenter": "Centre de Commande",
@@ -14,7 +14,7 @@
     "heroTitle1": "Sécuriser",
     "heroTitle2": "Les Médicaments",
     "heroTitle3": "Globalmente.",
-    "heroDesc": "METRIX CHAIN� PharmaTrust™ utilise une cryptographie avancée et la technologie du registre décentralisé pour éliminer les médicaments contrefaits de la chaîne d'approvisionnement mondiale.",
+    "heroDesc": "METRIX CHAIN™ PharmaTrust™ utilise une cryptographie avancée et la technologie du registre décentralisé pour éliminer les médicaments contrefaits de la chaîne d'approvisionnement mondiale.",
     "heroBadge": "Immuable. Transparent. Vérifié.",
     "stats": {
       "authenticated": "Total Authentifié",
@@ -27,7 +27,7 @@
       "quantumHardened": "Résistance Quantique"
     },
     "ecosystemTitle": "Intégration de l'Écosystème Industriel",
-    "ecosystemDesc": "METRIX CHAIN� PharmaTrust se connecte directement à votre usine de fabrication, offrant une sérialisation en temps réel et une preuve cryptographique automatisée pour chaque unité produite.",
+    "ecosystemDesc": "METRIX CHAIN™ PharmaTrust se connecte directement à votre usine de fabrication, offrant une sérialisation en temps réel et une preuve cryptographique automatisée pour chaque unité produite.",
     "automationTitle": "Automatisation RIP Directe",
     "automationDesc": "Connectez-vous directement aux imprimantes industrielles (ZPL/EPL) pour générer instantanément des codes QR dynamiques avec des hachages cryptographiques intégrés.",
     "custodyTitle": "Garde Décentralisée",
@@ -39,13 +39,13 @@
     "zkProofs": "Preuves à Divulgation Nulle de Connaissance",
     "zkProofsDesc": "Vérifiez l'authenticité du produit sans exposer les données sensibles du lot.",
     "immutableLedger": "Registre Immuable",
-    "immutableLedgerDesc": "Basé sur METRIX CHAIN�, les enregistrements ne peuvent être modifiés ou supprimés après synchronisation.",
+    "immutableLedgerDesc": "Basé sur METRIX CHAIN™, les enregistrements ne peuvent être modifiés ou supprimés après synchronisation.",
     "apiIntegration": "Intégration API",
     "apiIntegrationDesc": "SDK faciles à utiliser pour les systèmes ERP et de gestion d'entrepôt existants.",
     "strategicAlliance": "Alliance Stratégique",
     "certifiedPartners": "Partenaires Globaux Certifiés",
-    "footerDesc": "Sécuriser la chaîne d'approvisionnement pharmaceutique par la décentralisation et la preuve mathématique. Conçu par METRIX CHAIN� pour un avenir plus sûr.",
-    "copyright": "© 2024 - 2026 METRIX CHAIN� PharmaTrust. Intégrité Immuable. Propulsé par METRIX CHAIN�."
+    "footerDesc": "Sécuriser la chaîne d'approvisionnement pharmaceutique par la décentralisation et la preuve mathématique. Conçu par METRIX CHAIN™ pour un avenir plus sûr.",
+    "copyright": "© 2024 - 2026 METRIX CHAIN™ PharmaTrust. Intégrité Immuable. Propulsé par METRIX CHAIN™."
   },
   "Auth": {
     "login": "Connexion",

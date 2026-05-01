@@ -1,4 +1,4 @@
-﻿import { Logo } from '@/components/ui/Logo';
+import { Logo } from '@/components/ui/Logo';
 import { Link } from '@/i18n/routing';
 import LoginForm from '@/components/auth/LoginForm';
 
@@ -16,7 +16,7 @@ export default function LoginPage() {
           <Logo variant="icon" className="h-20" />
         </div>
         <h2 className="text-4xl font-black font-space text-foreground tracking-tighter">
-          METRIX CHAIN� <span className="text-primary">PharmaTrust</span>
+          METRIX CHAIN™ <span className="text-primary">PharmaTrust</span>
         </h2>
         <p className="mt-3 text-sm text-muted-foreground font-bold uppercase tracking-[0.2em]">
           Immutable Integrity Protocol

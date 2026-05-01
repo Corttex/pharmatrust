@@ -1,6 +1,6 @@
-﻿{
+{
   "Index": {
-    "title": "METRIX CHAIN� PharmaTrust",
+    "title": "METRIX CHAIN™ PharmaTrust",
     "subtitle": "Universal Pharmaceutical Authentication Infrastructure",
     "description": "Protecting lives through immutable traceability on Blockchain.",
     "commandCenter": "Command Center",
@@ -14,7 +14,7 @@
     "heroTitle1": "Securing",
     "heroTitle2": "Medicine",
     "heroTitle3": "Globally.",
-    "heroDesc": "METRIX CHAIN� PharmaTrust™ uses advanced cryptography and decentralized ledger technology to eliminate counterfeit drugs from the global supply chain.",
+    "heroDesc": "METRIX CHAIN™ PharmaTrust™ uses advanced cryptography and decentralized ledger technology to eliminate counterfeit drugs from the global supply chain.",
     "heroBadge": "Immutable. Transparent. Verified.",
     "stats": {
       "authenticated": "Total Authenticated",
@@ -27,7 +27,7 @@
       "quantumHardened": "Quantum Hardened"
     },
     "ecosystemTitle": "Industrial Ecosystem Integration",
-    "ecosystemDesc": "METRIX CHAIN� PharmaTrust connects directly to your manufacturing floor, providing real-time serialization and automated cryptographic proof for every unit produced.",
+    "ecosystemDesc": "METRIX CHAIN™ PharmaTrust connects directly to your manufacturing floor, providing real-time serialization and automated cryptographic proof for every unit produced.",
     "automationTitle": "Direct RIP Automation",
     "automationDesc": "Connect directly to industrial printers (ZPL/EPL) to generate dynamic QR codes with embedded cryptographic hashes instantly.",
     "custodyTitle": "Decentralized Custody",
@@ -39,13 +39,13 @@
     "zkProofs": "Zero-Knowledge Proofs",
     "zkProofsDesc": "Verify product authenticity without exposing sensitive batch data.",
     "immutableLedger": "Immutable Ledger",
-    "immutableLedgerDesc": "Built on METRIX CHAIN�, records cannot be altered or deleted after sync.",
+    "immutableLedgerDesc": "Built on METRIX CHAIN™, records cannot be altered or deleted after sync.",
     "apiIntegration": "API Integration",
     "apiIntegrationDesc": "Easy-to-use SDKs for existing ERP and Warehouse Management Systems.",
     "strategicAlliance": "Strategic Alliance",
     "certifiedPartners": "Certified Global Partners",
-    "footerDesc": "Securing the pharmaceutical supply chain through decentralization and mathematical proof. Built by METRIX CHAIN� for a safer tomorrow.",
-    "copyright": "© 2024 - 2026 METRIX CHAIN� PharmaTrust. Immutable Integrity. Powered by METRIX CHAIN�."
+    "footerDesc": "Securing the pharmaceutical supply chain through decentralization and mathematical proof. Built by METRIX CHAIN™ for a safer tomorrow.",
+    "copyright": "© 2024 - 2026 METRIX CHAIN™ PharmaTrust. Immutable Integrity. Powered by METRIX CHAIN™."
   },
   "Auth": {
     "login": "Login",
@@ -92,7 +92,7 @@
   },
   "Nodes": {
     "title": "Global Node Network",
-    "subtitle": "Monitoring decentralized infrastructure for METRIX CHAIN�.",
+    "subtitle": "Monitoring decentralized infrastructure for METRIX CHAIN™.",
     "activeNodes": "Active Nodes",
     "latency": "Network Latency",
     "uptime": "Uptime",

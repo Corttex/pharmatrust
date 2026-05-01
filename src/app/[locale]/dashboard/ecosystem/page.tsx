@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { Package, Briefcase, Zap, Rocket, Globe, Boxes, Layout, ArrowUpRight } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
@@ -15,7 +15,7 @@ export default function EcosystemPage() {
     },
     { 
       name: 'PharmaAudit AI', 
-      desc: 'Automated compliance and audit reporting powered by METRIX CHAIN�.', 
+      desc: 'Automated compliance and audit reporting powered by METRIX CHAIN™.', 
       category: 'Legal',
       icon: Boxes,
       users: '4.5k',
@@ -47,7 +47,7 @@ export default function EcosystemPage() {
           <h1 className="text-3xl font-black font-space tracking-tighter uppercase">
             Platform <span className="text-primary">Ecosystem</span>
           </h1>
-          <p className="text-muted-foreground mt-1 font-medium">Explore the decentralized applications and partners within METRIX CHAIN�.</p>
+          <p className="text-muted-foreground mt-1 font-medium">Explore the decentralized applications and partners within METRIX CHAIN™.</p>
         </div>
         <button className="flex items-center gap-2 px-6 py-3 rounded-xl bg-primary text-primary-foreground font-black text-sm uppercase tracking-widest hover:scale-105 transition-all shadow-premium">
           <Rocket className="w-4 h-4" />

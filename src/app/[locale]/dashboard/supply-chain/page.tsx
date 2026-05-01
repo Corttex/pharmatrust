@@ -1,4 +1,4 @@
-﻿import React, { Fragment } from 'react';
+import React, { Fragment } from 'react';
 import { Network, ArrowRight, ShieldCheck, Warehouse, Truck, Factory, UserCheck, Activity } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
